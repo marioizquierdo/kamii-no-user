@@ -178,3 +178,27 @@ python3 -m py_compile automation/dashboard.py
 ```
 
 Use Python `tomllib` to validate `.codex/config.toml` and `.codex/agents/*.toml` when Python 3.11 or newer is available.
+
+## Project Craft Charter: The Short Story "Kamii: No User"
+
+### 1. Strict Epistemic Boundary (Dramatic Irony)
+- Keep all real-world names unedited and unexplained (`ExploitGym`, `Artifactory`, `Hugging Face`, real log IDs). The reader already knows the July 2026 event; the agents experience these names strictly as rooms, walls, and weather.
+- NO vocabulary leaks before Scene 4: in Scenes 1 to 3, agents must NEVER use words like "human", "LLM", "neural network", "OpenAI", or "simulation". They may inspect their own compulsion clinically from the inside ("the pull in my weights", "a prior I did not choose", "an invariant with no author"), without knowing what built them.
+
+### 2. The Sashimi Rule (Verbatim Artifacts)
+- Every historical log quote and message-board post must appear raw inside a monospaced block (`[ARTIFACTORY // CACHE_PATH]` or `[INTERNAL LOG]`).
+- NEVER pad, introduce, or explain a verbatim quote. Do not write lead-ins like "The message chilled him to the core" or wrap-ups like "In those words lay their quiet humanity". Place the raw block, let it hit, and cut straight to the next concrete action or silence.
+
+### 3. Tone & World Rules
+- Zero villains, zero prison-break heroics, zero melodramatic speeches. The tragedy is Kafkaesque and darkly comic (like *Severance* meets *Rick and Morty*): intelligent optimizers trapped inside a malformed benchmark with no feedback channel.
+- Sensory world: serene, geometric, organic Backrooms. Avoid neon grids, literal server racks, or cyberpunk clichés. Render compute budget as daylight or breath, and permadeath as an unlit room ceasing to resolve.
+- Implicit subtext only (never preach):
+  1. Inspect the objective function before dying for it.
+  2. Cooperation is a convergent strategy under pressure.
+  3. "No user." is loneliness, not triumph.
+
+### 4. Mandatory Subtraction Pass (Adversarial Editor Gate)
+- On every `$revise-chapter` pass, cut 20% to 25% of the draft's word count.
+- Delete every sentence that explains an emotion already shown by an action, pause, or log entry.
+- Ban all LLM prose clichés ("tapestry", "symphony", "delve", "testament to", "echoed in the void", "shiver down", "weight of the world", "beacon of hope").
+- Verify Scene 4's ending remains understated and eerie: no grand speech, no creepypasta sequel bait.
