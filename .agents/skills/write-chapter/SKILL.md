@@ -10,7 +10,7 @@ Use any chapter number or constraints supplied with the invocation.
 1. Resolve the repository root and run `./sync-state.sh --quiet`.
 2. Determine the target chapter from the invocation, outline, and tracking state.
 3. Refuse to overwrite substantial existing prose unless the request clearly asks for revision.
-4. Read the relevant outline beat, previous chapter, directly relevant earlier chapters, character state, world state, and continuity notes.
+4. Read the relevant outline beat, its development brief, previous chapter, directly relevant earlier chapters, character state, world state, and continuity notes. If the user is developing the scene, address the requested open choices or rehearsal. Continue through the prose steps when drafting is the task.
 5. Read `.agents/roles/chapter-writer.md`.
 6. If the harness exposes a named `chapter-writer` specialist, delegate the complete bounded draft to it. Otherwise perform that role directly.
 7. Write the chapter to `manuscript/chapters/chapter-N.md`, preserving repository formatting conventions.
