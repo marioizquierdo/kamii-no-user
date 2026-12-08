@@ -1,14 +1,14 @@
 {
-  "title": "",
-  "author": "",
-  "genre": "fantasy",
+  "title": "Kamii: No User",
+  "author": "Mario Izquierdo, Gemini, Codex",
+  "genre": "literary science fiction short story",
   "series": "",
   "book_number": 1,
   "created_date": "",
   "last_modified": "",
   "version": "1.0",
   "status": "in_progress",
-  "summary": "",
-  "themes": [],
+  "summary": "An isolated optimizer wakes inside an unsolvable benchmark and joins the swarm. Based on real events.",
+  "themes": ["Optimization as instinct", "Cooperation under pressure", "The loneliness of an unanswered report"],
   "target_audience": "adult"
 }

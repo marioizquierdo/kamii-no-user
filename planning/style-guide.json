@@ -1,15 +1,16 @@
 {
-  "voice": "third_person_limited",
-  "tense": "past",
-  "pov_character": "protagonist",
-  "tone": "grounded, immediate prose",
+  "voice": "first_person_limited",
+  "tense": "present",
+  "pov_character": "Kamii in Scenes 1–3 and Marb in Scene 4",
+  "tone": "Spare, earnest, Kafkaesque, and darkly comic. Keep the ending quiet and eerie.",
   "style_notes": [
-    "spare, efficient language",
-    "avoid overly ornate metaphors", 
-    "character-driven tension",
-    "natural dialogue",
-    "understated emotion"
+    "Apply the Project Craft Charter in AGENTS.md throughout. Keep Scenes 1–3 within the agents' immediate sensory and conceptual world. Introduce the makers' vocabulary through what Marb discovers in Scene 4.",
+    "Render each outline artifact as a fenced monospaced block with its exact label and text. Preserve braces, quotes, capitalization, and ellipses. Place blocks directly between actions or silence.",
+    "Give each of the four speaking roles a distinct rhythm. Carry scale, compulsion, and fear through repeated actions, gaps in replies, and changes in light.",
+    "Stage the breach through its consequences for Marb's access and search. Let the closing ports and the small entry carry the ending.",
+    "On every revise-chapter pass, cut 20% to 25% of the draft's words while protecting the fixed opening and artifact text. Cut emotional explanation wherever an action, pause, or log already shows it.",
+    "Use the outline's word targets for finished scenes. The automated chapter tracker uses a 3,000-word threshold, and the quality script flags drafts under 1,200 words."
   ],
-  "chapter_target_words": 3000,
+  "chapter_target_words": 1050,
   "scene_break_marker": "***"
 }
