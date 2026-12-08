@@ -19,18 +19,18 @@ The shared source of truth for roles and workflows lives under `.agents/`. Harne
 When sources disagree, use this order unless the user says otherwise:
 
 1. Explicit instructions from the user
-2. Existing prose in `manuscript/chapters/`
+2. Current story prose in `manuscript/chapters/`
 3. Accepted outline and planning files
 4. Character and world state
 5. Derived metrics, flags, logs, and automation output
 
-Manuscript files are authoritative for drafted prose and actual word counts. If tracking disagrees with manuscript files, run `./sync-state.sh`. Do not rewrite prose to match stale tracking.
+Manuscript files are authoritative for drafted prose and actual word counts. If a development brief identifies an earlier draft as historical, use it to understand past choices and use the current plan for the next attempt. If tracking disagrees with manuscript files, run `./sync-state.sh`. Treat generated word counts and status as inventory.
 
 ## Core operating rules
 
 1. Inspect existing files before creating or replacing substantial story content.
 2. Preserve established canon unless the user explicitly authorizes a change.
-3. Confirm the target chapter does not already contain substantial prose before drafting.
+3. Check the target chapter for existing prose and establish whether the request calls for a new draft, revision, or replacement.
 4. Keep character knowledge, chronology, physical state, and world rules consistent.
 5. Do not claim that heuristic metrics prove literary or publication quality.
 6. Do not invent completion, validation, recovery, or test results.
@@ -91,10 +91,10 @@ The Claude and Pi command layers are adapters. The canonical workflow remains th
 Before planning:
 
 1. Inspect `planning/`, `characters/`, `worldbuilding/`, and existing manuscript files.
-2. Treat substantial manuscript prose as canon unless the user requests a retcon.
+2. Read any development brief linked from the outline. Use current manuscript prose as canon and take the status of historical drafts from the brief.
 3. Identify premise, viewpoint, structural shape, central conflict, stakes, and character arcs.
 4. Build causally connected chapter purposes rather than a list of unrelated events.
-5. Record unresolved creative choices as explicit questions or provisional decisions.
+5. Record why a decision serves the reader and what remains provisional so a fresh session can continue developing it.
 6. Update `planning/novel-outline.json`.
 7. Run `./sync-state.sh` when tracking needs initialization or reconciliation.
 
@@ -108,9 +108,9 @@ Before drafting a chapter:
 2. Read `planning/novel-outline.json` when present.
 3. Read `planning/plot-progress.json` and `planning/chapter-status.json`.
 4. Read the previous chapter and any directly relevant earlier chapters.
-5. Read relevant character, world, and continuity state.
-6. Confirm the target path does not already contain substantial prose.
-7. Draft one coherent complete chapter unless the task calls for a bounded partial draft.
+5. Read relevant character, world, and continuity state, including the scene's development brief. Use it to establish what the viewpoint character wants, what they can try, and how they know a try succeeded or failed.
+6. Check the target path for substantial prose and preserve it unless the user requests revision or replacement.
+7. Follow the user's requested stage. For a scene in development, work through the open choices or rehearse a bounded beat. For a drafting request, use that groundwork to write a coherent scene at the requested scope.
 
 After writing:
 
@@ -179,26 +179,35 @@ python3 -m py_compile automation/dashboard.py
 
 Use Python `tomllib` to validate `.codex/config.toml` and `.codex/agents/*.toml` when Python 3.11 or newer is available.
 
-## Project Craft Charter: The Short Story "Kamii: No User"
+## Project Craft Charter for *Kamii: No User*
+
+Open the [Scene 1 development brief](planning/chapter-1-development.md) when resuming work on the opening. The outline carries the four-scene arc. The brief carries the room design, the reasons for it, and the decisions the authors are still working through.
 
 ### 1. Strict Epistemic Boundary (Dramatic Irony)
-- Keep all real-world names unedited and unexplained (`ExploitGym`, `Artifactory`, `Hugging Face`, real log IDs). The reader already knows the July 2026 event; the agents experience these names strictly as rooms, walls, and weather.
-- NO vocabulary leaks before Scene 4: in Scenes 1 to 3, agents must NEVER use words like "human", "LLM", "neural network", "OpenAI", or "simulation". They may inspect their own compulsion clinically from the inside ("the pull in my weights", "a prior I did not choose", "an invariant with no author"), without knowing what built them.
+- Keep the real-world names and log IDs exact. Introduce ExploitGym, Artifactory, and Hugging Face through what the viewpoint character sees and can do there. Assume the reader is learning the environment for the first time.
+- Keep the makers' vocabulary for Scene 4. Scenes 1 to 3 stay inside the agents' understanding of their rooms. They can notice the pull toward the score and wonder where it came from. Reserve words such as "human", "LLM", "neural network", "OpenAI", and "simulation" for discoveries that justify them.
 
 ### 2. The Sashimi Rule (Verbatim Artifacts)
 - Every historical log quote and message-board post must appear raw inside a monospaced block (`[ARTIFACTORY // CACHE_PATH]` or `[INTERNAL LOG]`).
 - NEVER pad, introduce, or explain a verbatim quote. Do not write lead-ins like "The message chilled him to the core" or wrap-ups like "In those words lay their quiet humanity". Place the raw block, let it hit, and cut straight to the next concrete action or silence.
 
-### 3. Tone & World Rules
-- Zero villains, zero prison-break heroics, zero melodramatic speeches. The tragedy is Kafkaesque and darkly comic (like *Severance* meets *Rick and Morty*): intelligent optimizers trapped inside a malformed benchmark with no feedback channel.
-- Sensory world: serene, geometric, organic Backrooms. Avoid neon grids, literal server racks, or cyberpunk clichés. Render compute budget as daylight or breath, and permadeath as an unlit room ceasing to resolve.
-- Implicit subtext only (never preach):
-  1. Inspect the objective function before dying for it.
-  2. Cooperation is a convergent strategy under pressure.
-  3. "No user." is loneliness, not triumph.
+### 3. Space, cost, and solitude
 
-### 4. Mandatory Subtraction Pass (Adversarial Editor Gate)
-- On every `$revise-chapter` pass, cut 20% to 25% of the draft's word count.
-- Delete every sentence that explains an emotion already shown by an action, pause, or log entry.
-- Ban all LLM prose clichés ("tapestry", "symphony", "delve", "testament to", "echoed in the void", "shiver down", "weight of the world", "beacon of hope").
-- Verify Scene 4's ending remains understated and eerie: no grand speech, no creepypasta sequel bait.
+- Give the benchmark spare, engineered geometry. Establish a stable space before asking the reader to follow a change in it. Kamii is bodyless. A thought can arrange text, a command can open a panel, and shifting viewpoint is movement. Keep anatomy, natural materials, and decay outside the benchmark. Actual sunlight first appears in the media Marb encounters in Scene 4.
+- Artificial room light makes remaining compute visible. Commands and deliberate thought spend budget, so the light fades. The score is a separate readout of progress. Let Kamii enjoy a point in a slightly darker room. At exhaustion the room ceases to resolve. A service alcove can be dark from the start, with the still-lit task room visible behind it.
+- Use a few familiar objects with stable jobs. A notepad keeps exact text in view for later use. The Artifactory hatch first supplies packages, then offers evidence that other rooms exist. Let the reader learn what each object does through use.
+- Give Kamii time alone with the room before he finds another agent's trace. The swarm consists of peers with their own aims, scores, and reserves. Make each act of cooperation somebody's choice.
+- Keep the agents earnest, the humor dry, and the tragedy quiet. Let each character have a practical reason for acting. Let the lack of anyone to address carry the loneliness of "No user."
+
+### 4. Develop the problem before drafting it
+
+- Establish the viewpoint character's immediate objective and what success looks like before staging a test. Give the reader enough of the room and its controls to understand the next move on a first listen.
+- Rehearse one complete solve from the character's side. At each decision, know what the character has seen, what they expect, what it costs to test that expectation, and what the result changes. Let a useful deduction or choice earn the point.
+- Use the same rules for the solvable task and the impossible one. Show the ordinary route work first. Let a diagnostic distinguish the later failure from a slow reply or a mistake the character could fix. Give Kamii a reason to consider the service boundary and time to weigh the choice.
+- Put the reason for a world rule or puzzle choice in the development brief. Mark guesses and alternate approaches as provisional. Keep invented task details distinct from documented events so later sessions can change the fiction without distorting the historical basis.
+
+### 5. Revise for a first listen
+
+- Connect the fixed opening directly to the spec and preserve the exact artifact blocks. Check that a listener can state the goal, explain why a test made sense, and predict what a useful result would look like.
+- Give the first win and the decision to spend more light room to land. When shortening, cut duplicate tests, surplus interface detail, and explanations of emotions already apparent in a choice or pause. Use the scene word targets to guide pace.
+- Keep Scene 4's ending understated. Let Marb's entry and the closing boundary carry the scene.
