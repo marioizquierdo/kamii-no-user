@@ -1,1 +1,8 @@
-{}
+{
+  "chapter_1": {
+    "status": "in_progress",
+    "words": 991,
+    "file_exists": true,
+    "path": "manuscript/chapters/chapter-1.md"
+  }
+}
