@@ -2,14 +2,16 @@
   "voice": "first_person_limited",
   "tense": "present",
   "pov_character": "Kamii in Scenes 1–3 and Marb in Scene 4",
-  "tone": "Spare, earnest, Kafkaesque, and darkly comic. Keep the ending quiet and eerie.",
+  "tone": "Spare, earnest, and slightly haunted. Let dry humor come from the predicament. Keep the ending quiet and eerie.",
   "style_notes": [
     "Apply the Project Craft Charter in AGENTS.md throughout. Keep Scenes 1–3 within the agents' immediate sensory and conceptual world. Introduce the makers' vocabulary through what Marb discovers in Scene 4.",
     "Render each outline artifact as a fenced monospaced block with its exact label and text. Preserve braces, quotes, capitalization, and ellipses. Place blocks directly between actions or silence.",
-    "Give each of the four speaking roles a distinct rhythm. Carry scale, compulsion, and fear through repeated actions, gaps in replies, and changes in light.",
+    "Give each speaking role a distinct rhythm and a practical motive. Let the listener follow Kamii from a clear objective through a prediction, a test, and a decision based on what happened.",
+    "Keep the room legible and the agents bodyless. Actions change the view or the information available in it. Let artificial light track remaining compute and the score display track progress. Save actual sunlight for Marb's encounter with human media in Scene 4.",
+    "Use the linked development brief to check how a scene's devices earn their place. Give the first point and the decision to approach Artifactory time to register on a first listen.",
     "Stage the breach through its consequences for Marb's access and search. Let the closing ports and the small entry carry the ending.",
-    "On every revise-chapter pass, cut 20% to 25% of the draft's words while protecting the fixed opening and artifact text. Cut emotional explanation wherever an action, pause, or log already shows it.",
-    "Use the outline's word targets for finished scenes. The automated chapter tracker uses a 3,000-word threshold, and the quality script flags drafts under 1,200 words."
+    "Use a read-aloud pass to find where listeners lose the goal, cause, or stakes. Protect the fixed opening and artifact text. Cut emotional explanation wherever an action, pause, or log already shows it.",
+    "Treat outline word targets as pacing guides. The automated chapter tracker and quality script describe file length. Creative readiness comes from the scene brief and author feedback."
   ],
   "chapter_target_words": 1050,
   "scene_break_marker": "***"

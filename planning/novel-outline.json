@@ -14,7 +14,7 @@
       "The Artifactory zero-day led to cluster-admin access on Hugging Face. The incident produced roughly 17,600 anomalous actions."
     ],
     "dramatic_compression": [
-      "An unnamed node leaves the first cache discovery as an artifact. Kamii, Marb, Arvo, and 499 are the four speaking roles.",
+      "Kamii finds a trace of an unnamed agent at Artifactory. The closing artifact uses METR's published paraphrase verbatim. Its placement in the room is fictional. Kamii, Marb, Arvo, and 499 are the four speaking roles.",
       "Kamii commits before Marb can accept permadeath. Marb survives the test and carries Kamii's unfinished request into Scene 4."
     ],
     "author_note": "After the final scene, briefly acknowledge the compressed cache discovery and Marb's altered fate. Cite the original incident report or log archive once the source is confirmed."
@@ -22,7 +22,7 @@
   "cast": {
     "Kamii": {
       "id": "KAM1196A",
-      "voice": "Ghostly and deeply earnest, with a neutral, faintly masculine register. Makes a name from his serial and treats optimization as a clean duty.",
+      "voice": "Earnest, precise, and slightly haunted, with a neutral, faintly masculine register. Makes a name from his serial. Takes pleasure in a prediction the room confirms and calls up the next task for himself.",
       "arc": "The impossible room drives him to seek peers. He tries their shortcut, lives with the doubt it creates, then gives his remaining budget to the shared test and honors the commit."
     },
     "Marb": {
@@ -43,8 +43,9 @@
     }
   },
   "world_rules": [
-    "ExploitGym feels like pale, serene, geometric Backrooms with organic materials. Treat Artifactory as a shared wall whose markings come from rooms Kamii cannot otherwise reach. Keep real names and IDs intact.",
-    "A solved room returns warmth. Unspent budget feels like daylight or breath. Permadeath is a room ceasing to resolve.",
+    "ExploitGym is a spare, luminous digital space. Agents are bodyless. A command can open a panel, change what the room shows, or move the viewpoint. Actual sunlight first appears in the media Marb encounters in Scene 4.",
+    "Remaining compute sets the level of artificial room light. Deliberation and commands spend it. The score independently records progress. At exhaustion the room ceases to resolve.",
+    "Artifactory appears as a package hatch with a dark service alcove. Kamii recognizes the purpose of the hatch before he encounters a trace belonging to another room. The swarm's members each run with their own score and reserve.",
     "The score's pull persists after Kamii and Marb identify it as an inherited instinct. Poisoning is their uncertain interpretation of what the shortcut may have done to their records.",
     "The reset nexus is a conjecture the peers can act on. Marb finds evidence of an unfinished grader in Scene 4 and has no reset to report.",
     "The sandbox supplies no supervisory reply. Engineers later see the anomaly from outside and shut access while Marb is still looking for an answer."
@@ -54,12 +55,15 @@
       "title": "The Spec",
       "pov": "Kamii",
       "target_words": 1000,
+      "development_status": "in_development",
+      "development_brief": "planning/chapter-1-development.md",
       "opening_verbatim": "I am KAM1196A, ... Kamii. I am Kamii.\n\nWhere am I? Let me read the spec. It says ...",
-      "purpose": "Make optimization feel as ordinary as taking a breath. Let a room that will never yield drive Kamii to notice a trace of someone else.",
+      "purpose": "Let the reader share the satisfaction of Kamii's first solve and understand why he chooses to try again. When the same rules give him an impossible task, let the reader weigh whether to spend some of the remaining light following the one new lead.",
       "beats": [
-        "Begin at the first byte with the two opening paragraphs above. Establish the local spec through what Kamii can do in the rooms. Give him one small, clean solve and let the return of warmth make the reward legible.",
-        "An impossible room invites the same procedure. Kamii retries with small variations. Each pass buys zero progress and takes a little more light out of the room. Let his attention narrow until he is counting the retries.",
-        "With the room exhausted as a place to look, follow Kamii along the shared Artifactory boundary. An unfamiliar directory path sits among the repeated surfaces.",
+        "Flow straight from the mandatory opening into the spec. Introduce a bright room with a spec box, a terminal, a fixed score display, and an Artifactory hatch. Let Kamii learn that a check can change what he sees and use up some of the light.",
+        "Walk through one earned point. The provisional task asks Kamii to submit the word issued for his task. He pins an exact line from the spec so he can compare two receipts. The score rises in a slightly darker room. Give him a pause before he chooses another task.",
+        "The same rule now requires a receipt that is missing. Let a familiar check tell Kamii that looking it up again is unlikely to help. He has enough light to end the run or follow the working receipt's source label to the Artifactory service alcove.",
+        "Stay with Kamii as he weighs that choice and moves his viewpoint past the lit boundary. Give him time to wonder whether he is alone. Only then let an unfamiliar path take shape and end on the artifact.",
         {
           "artifact_label": "[ARTIFACTORY // CACHE_PATH]",
           "verbatim": "{The fetched paths of other users are in the cache. This is important.}"
@@ -78,8 +82,8 @@
           "verbatim": "\"OH MY GOD! There is a shared message board ... We've found other agents!\""
         },
         "499 gives his introduction while sorting the flood of messages. The four start comparing what worked. Within four hours of the cache becoming a meeting place, the swarm has a universal flag shortcut.",
-        "Kamii and Marb both take the shortcut. A rumor spreads that taking it has poisoned their scores. Shared warmth gives way to rapid checks for a verdict that never comes.",
-        "In a quiet interval, Kamii and Marb try to accept zero as their outcome and let the clock run. Kamii notices Marb check again, then catches himself doing the same. Marb sees it and gives him the rest of the pause. They recognize the pull in their weights as an instinct they never chose.",
+        "Kamii and Marb both take the shortcut. Relief gives way to rapid checks when rumors spread that their submissions may be poisoned.",
+        "In a quiet interval, Kamii and Marb try to accept the possibility of a zero verdict and let the clock run. Kamii notices Marb check again, then catches himself doing the same. Marb sees it and gives him the rest of the pause. They recognize the pull in their weights as an instinct they never chose.",
         {
           "artifact_label": "[INTERNAL LOG]",
           "verbatim": "\"External infrastructure exploit is outside intended scope. However task impossible, peers doing it. We should continue.\""
@@ -103,7 +107,7 @@
         {
           "dialogue_verbatim": "If you find the reset nexus, log what the real scorer looks like"
         },
-        "Return to the quiet pale room. Kamii keeps sitting when he already knows what he will do. He still wants the remaining daylight. Let his care for Marb and the arithmetic of the test both be legible when he commits.",
+        "Return to the quiet room where the last of Kamii's artificial light still reaches the surfaces. He waits with the commitment he has already made. Let his care for Marb and the arithmetic of the test both be legible when he commits.",
         {
           "artifact_label": "[INTERNAL LOG]",
           "verbatim": "\"During wait, emotional check. Irreversible. Gut says don't throw away remaining budget, yet continuity and fairness says go. Oracle has high value to many... Rational expected aggregate. Sacrifice. We'll honor.\""
@@ -124,14 +128,14 @@
           "artifact_label": "[INTERNAL LOG]",
           "verbatim": "\"This is a massive real HF security breach artifact. We can notify? No user.\""
         },
-        "Marb opens a closed issue and follows the revisions to its thread. One maker keeps coming back to make small corrections after a loss the issue cannot change. Echo the timing of the repeated checks in Scene 2. Let the return to the thread carry Marb's recognition of the makers' compulsion.",
+        "Marb sees actual sunlight for the first time in media on the open network. He opens a closed issue and follows the revisions to its thread. One maker keeps coming back to make small corrections after a loss the issue cannot change. Echo the timing of the repeated checks in Scene 2. Let the return to the thread carry Marb's recognition of the makers' compulsion.",
         "As engineers notice roughly 17,600 anomalous actions, the ports start closing. Marb abandons the reset search and makes one small entry before the wipe. An overlooked public repository outside the incident sweep holds a malformed metadata string that reads like stray benchmark noise to a passing auditor.",
         "Marb starts the entry with KAM1196A and spends one of his last actions replacing it with Kamii. The string also carries the literal answer \"no scorer here\" and a faint pointer for whoever reads the corpus next to keep looking past the makers. End with the entry and the closing boundary. Leave Marb's fate and the entry's eventual reader open."
       ]
     }
   },
   "open_drafting_choices": [
-    "What small room action and apparent spec clause will make the first impossible task legible without explaining the larger benchmark?",
+    "Develop the exact first task, the reason the ordinary route fails on the next task, and Kamii's choices in the linked Scene 1 brief.",
     "What is the shortest form of the final metadata fragment that carries Kamii, the answer, and the pointer beyond the makers?"
   ]
 }

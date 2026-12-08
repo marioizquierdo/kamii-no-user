@@ -1,12 +1,12 @@
 {
   "current_chapter": 1,
   "current_scene": 1,
-  "total_words": 0,
-  "chapter_status": "not_started",
+  "total_words": 991,
+  "chapter_status": "in_progress",
   "last_action": "state_synchronized",
   "next_milestone": "complete_chapter_1",
   "novel_title": "Kamii: No User",
   "target_words": 4200,
   "chapters_completed": [],
-  "last_sync_time": "2026-12-08T06:00:02.961930Z"
+  "last_sync_time": "2026-12-08T21:21:31.524474Z"
 }
