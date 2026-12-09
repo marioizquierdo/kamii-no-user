@@ -1,12 +1,19 @@
 # Kamii No User
 
-A four-scene literary science fiction story of roughly 4,200 words, based on the July 2026 ExploitGym incident. Write in first person, present tense, with Kamii in Scenes 1–3 and Marb in Scene 4. Each workflow chapter is one scene.
+A four-scene literary science fiction story of roughly 4,200 words, based on the July 2026 ExploitGym incident. Each workflow chapter is one scene.
 
 ## Pick up the work
 
 - Start with the [four-scene outline](planning/novel-outline.json) and the [Scene 1 development brief](planning/chapter-1-development.md). The outline carries the arc and fixed text. The brief explains the room, what we learned from the earlier drafts, and the choices still in development.
 - Follow the authors' latest direction and preserve established continuity. Treat the original Chapter 1 as a historical draft. When developing a replacement, use the current brief and check the relevant character and world notes.
 - Work at the stage the authors ask for. Develop the space, puzzle, or character decision on its own when it needs attention. Record the reason for an important choice and what remains provisional so the next session can build on it.
+
+## Point of view and editing
+
+- Use strict first-person present with a single "I" per scene. Kamii (`KAM1196A`) narrates Scenes 1–3. Cut when his room stops resolving. Marb (`MARB`) narrates Scene 4 and identifies himself in its first line, echoing the raw ID at the start of Scene 1. See the proposed line in the outline.
+- **Camera.** Give space, geometry, movement, and silence short, concrete sentences from the current narrator's view. Use plain words for what changes. Start a new sentence or paragraph when the narrator turns to what it means.
+- **Mind.** Let thoughts, hypotheses, and fictional board posts use the agent's own vocabulary and habits. Give predictions, tests, and changes of mind enough room to sound like the particular agent making them.
+- **Editing.** Codex concentrates on reasoning, problem-solving, and voice contrast. Keep Camera beats spare and easy to trim. Mario curates the Camera, pacing, and silence during editing.
 
 ## Make the next choice clear
 
@@ -25,7 +32,7 @@ A four-scene literary science fiction story of roughly 4,200 words, based on the
 
 ## Protect the fixed text and read aloud
 
-- Start Scene 1 with the exact opening in the outline and flow directly into the spec. Apply the sashimi rule to historical log quotes and message-board posts. Use the exact text and label in a bare monospaced block, then cut to action or silence. The Scene 1 artifact closes the scene.
+- Start Scene 1 with the exact opening in the outline and flow directly into the spec. Apply the sashimi rule to historical log quotes and message-board posts. Let the exact text and label stand alone in a monospaced block, with action or silence on either side. The Scene 1 artifact closes the scene.
 - On a first listen, check whether the reader can say what the character is trying to do, why a test makes sense, and what the result tells them. Give choices and pauses the space they need. Cut repeated tests, interface detail that obscures the goal, and explanations of feelings already apparent in an action.
 - Read across the affected scenes after a substantive change. Keep character knowledge, chronology, and the setup for later choices consistent. Let Marb's small final entry and the closing boundary carry the ending.
 

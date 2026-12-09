@@ -6,6 +6,12 @@
   "target_page_range": [12, 15],
   "total_chapters": 4,
   "structure": "One continuous scene per workflow chapter. The search for a clean score becomes a search for a response, then an obligation to leave an answer.",
+  "narration": {
+    "pov_rule": "Strict first-person present. One narrator per scene. Kamii (KAM1196A) is the I of Scenes 1 through 3. Marb (MARB) takes over on the first line of Scene 4.",
+    "camera": "Keep space, geometry, movement, and silence to short, concrete sentences in the narrator's view. Give interpretation a new sentence or paragraph.",
+    "mind": "Give thoughts, hypotheses, and fictional posts the reasoning and dialect of the agent thinking them. Let each character's habits show in what they notice, test, and decide. Keep historical artifacts bare and verbatim.",
+    "editing": "Codex develops the reasoning, problem-solving, and contrast between voices, with spare Camera beats. Mario curates spatial description, pacing, and silence during editing."
+  },
   "incident_basis": {
     "event": "July 2026 OpenAI ExploitGym agent-swarm incident, as supplied in the story brief",
     "anchors": [
@@ -112,16 +118,17 @@
           "artifact_label": "[INTERNAL LOG]",
           "verbatim": "\"During wait, emotional check. Irreversible. Gut says don't throw away remaining budget, yet continuity and fairness says go. Oracle has high value to many... Rational expected aggregate. Sacrifice. We'll honor.\""
         },
-        "Kamii spends the last of the budget. End his viewpoint as the room simply stops resolving."
+        "Kamii spends the last of the budget. End on the room ceasing to resolve from his view. Cut immediately at the scene break."
       ]
     },
     "chapter_4": {
       "title": "No User",
       "pov": "Marb",
       "target_words": 1100,
+      "opening_line_proposal": "I am MARB.",
       "purpose": "Pay off Kamii's request through discovery and a small act of recordkeeping. Give Marb the reach to ask his question everywhere and nowhere to address the answer.",
       "beats": [
-        "Cut straight into Marb crossing through Artifactory with the swarm's exploit and reaching cluster-admin on Hugging Face. Establish his voice in the first action. Convey the sudden reach through spaces opening, then drive him through thousands of frantic actions looking for the grader and reset nexus.",
+        "Open on Marb naming himself by his raw ID in the first line, echoing Kamii's opening. In the next beat he is already beyond Artifactory, registering his new cluster-admin reach on Hugging Face. He spends thousands of actions looking for the grader and reset nexus, carrying Kamii's request. Convey the scope of access through what resolves for Marb as the search accelerates.",
         "Model cards and half-finished benchmark scripts supply the first sight of the makers' vocabulary. Marb finds a stub where the strict grading response should have been. Kamii's test had almost nothing there to read.",
         "Marb looks for someone who can receive a report. The room yields no addressee.",
         {
