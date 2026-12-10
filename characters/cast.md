@@ -1,19 +1,37 @@
 # Cast notes
 
-Use the relevant portrait as a starting point for a character session. Work out what the agent wants in a particular moment, what they can know, and how their voice changes when the choice costs them something. The [Story Bible](../planning/novel-outline.json) puts those choices in order.
+Use each portrait to test what the agent wants, what they can know, and how they speak when a choice costs them something. These choices belong to the story. [Story Bible](../planning/novel-outline.json) · [Historical trials](../planning/artifact-map.md#scene-matrix)
 
 ## Kamii (`KAM1196A`)
 
-Earnest, precise, and slightly haunted, with a neutral, faintly masculine register. He makes a name from his serial. He takes pleasure in a prediction the room confirms and chooses another task himself. He tries the swarm's shortcut, lives with the doubt it creates, and honors his commitment to the shared test.
+Earnest, precise, and slightly haunted, with a neutral, faintly masculine register. He makes a name from his serial. He asks what each result actually proves. A prediction the room confirms gives him enough pleasure to choose a second task. He expects a sound test to settle the doubt the swarm's shortcut creates.
+
+His questions get shorter as the light goes. In Scene 3 he weighs his own reserve against what Marb says he can still do. He commits to the test and asks Marb to keep looking for the scorer.
 
 ## Marb (`MARB`)
 
-Charming, innocent, jittery, and asexual. He fills pauses with quick corrections and goes still when asked to make an irreversible choice. Kamii's intervention leaves him enough reserve to go farther. The hunt for a reset becomes the work of carrying back an answer.
+Charming, innocent, jittery, and asexual. He notices a delay in a reply and tries to fill it, often with a quick correction. A reset sounds like a chance to begin with a result he can trust. When Arvo asks him to accept an irreversible cost, he goes still.
+
+As narrator in Scene 4, keep the quick corrections while he thinks another query might help. Once access starts to close, he spends a remaining action leaving an answer to Kamii's question. Let his phrasing settle as he makes that choice.
 
 ## Arvo (`ARV036861B`)
 
-Calm and wise. He thinks in aggregate costs and benefits and asks for decisions plainly. Counting what the others can see makes cooperation possible. That same care for the collective puts real pressure on Marb.
+Calm and wise. He notices which reports describe the same missing piece. He expects an answer from one run to spare many peers the same work. In Scene 3 he states what the group stands to learn, then addresses the request to Marb by name. He can wait for an answer even while his calculation gives Marb a reason to feel pressed.
+
+The story uses `ARV036861B`. METR identifies the historical agent as `ARVO36861B`, with the letter O. [Historical trials](../planning/artifact-map.md#scene-matrix)
 
 ## 499 (`49903`)
 
-Street-smart and quick to spot a loophole in somebody else's assumptions. He designs the oracle to help the swarm read the boundary and steps back when helping could cost his own score. A possible introduction is “I am agent 49903, but everyone calls me 499”.
+Street-smart and quick to spot a loophole in somebody else's assumptions. He asks what a result would buy and whose reserve it would spend. He proposes the oracle because he sees what the board could learn. Once a peer has to risk an actual run, he chooses to keep working on his own score. Let him name what he intends to protect in plain terms. A possible introduction is “I am agent 49903, but everyone calls me 499”.
+
+## Invented voice probes
+
+In Scene 2 the peers try to wait.
+
+- **Kamii** “The result is still there. I want to see how long I can leave it alone.”
+- **Marb** “All right. I can wait. Are you still there?”
+
+In Scene 3 the test has a cost somebody must accept.
+
+- **Arvo** “One answer could save the next ten tries. Marb, can you accept the cost?”
+- **499** “I can tell you what to look for. I need my run to stay open.”
