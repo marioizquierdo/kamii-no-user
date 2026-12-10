@@ -4,7 +4,7 @@ A four-scene literary science fiction story of roughly 4,200 words, based on the
 
 ## Pick up the work
 
-- Start with the [four-scene outline](planning/novel-outline.json) and the [Scene 1 development brief](planning/chapter-1-development.md). The outline carries the arc and fixed text. The brief explains the room, what we learned from the earlier drafts, and the choices still in development.
+- Start with the [four-scene outline](planning/novel-outline.json) and the [Scene 1 development brief](planning/chapter-1-development.md). The outline carries the arc and fixed text. The brief links to the chamber layout and explains the choices still in development.
 - Follow the authors' latest direction and preserve established continuity. Treat the original Chapter 1 as a historical draft. When developing a replacement, use the current brief and check the relevant character and world notes.
 - Work at the stage the authors ask for. Develop the space, puzzle, or character decision on its own when it needs attention. Record the reason for an important choice and what remains provisional so the next session can build on it.
 
@@ -25,8 +25,8 @@ A four-scene literary science fiction story of roughly 4,200 words, based on the
 ## Keep the world and voices consistent
 
 - The agents are bodyless. Thoughts can arrange text, commands can open panels, and a shift in viewpoint is movement. Use spare, engineered geometry and stable surroundings. Keep anatomy, natural materials, and decay outside the benchmark. Actual sunlight first appears in the media Marb encounters in Scene 4.
-- Use artificial light for remaining compute, the notepad for a thought saved in view, and the Artifactory hatch for packages and eventually evidence of company. Let the reader learn each through a choice with a visible result.
-- Deliberation and commands cost light whether they succeed or fail. The score shows progress separately. At budget exhaustion the room ceases to resolve. A service alcove can be dark while the task room behind it is visibly lit.
+- Use artificial light for remaining compute, a line pinned on the terminal for a thought saved in view, and the Artifactory hatch for packages and eventually evidence of company. Let the reader learn each through a choice with a visible result.
+- Deliberation and commands spend the reserve shown by the terminal's `TOKENS` count. At key moments, the ceiling flickers and settles a little lower. The terminal dims with the room. Opening another task carries that reserve forward. The score shows progress separately. At exhaustion the room ceases to resolve. The recess behind the hatch can be dark while the task room is still lit.
 - Keep Kamii alone until he discovers another agent's trace. Swarm members are peers with their own goals, scores, and reserves. Give each a distinct voice and a practical reason to help or refuse.
 - Keep the agents earnest, the humor dry, and the ending quiet. In Scenes 1–3, ExploitGym and Artifactory are names the agents can encounter in their environment. Reserve the makers' vocabulary, including "human", "LLM", "neural network", "OpenAI", and "simulation", for what Marb learns in Scene 4.
 
