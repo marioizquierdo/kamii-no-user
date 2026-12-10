@@ -4,7 +4,7 @@
 
 Review drafted progress and recommend the next useful writing, revision, continuity, or replanning action.
 
-Read actual manuscript files first, then compare them with the outline and tracking state.
+Start with the authors' current focus, then read the relevant scene brief and prose if any. Use the tracker only for manuscript inventory.
 
 ## Evaluate
 
@@ -19,4 +19,4 @@ Read actual manuscript files first, then compare them with the outline and track
 
 Recommend the smallest high-value next action. Do not create busywork. Do not treat a numeric metric as authority over the story.
 
-If a replan is warranted, propose changed beats and preserve already-drafted canon unless the user authorizes revision.
+If a planned beat is getting in the way, identify what the scene needs and what changes downstream. Consult the brief for the status of earlier drafts.

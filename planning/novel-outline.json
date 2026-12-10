@@ -5,13 +5,14 @@
   "target_word_count": 4200,
   "target_page_range": [12, 15],
   "total_chapters": 4,
+  "planning_status": "Working outline. Change a proposed beat, line, or mechanism when development finds a more convincing choice. Record the reason and check what follows from it.",
   "structure": "One continuous scene per workflow chapter. The search for a clean score becomes a search for a response, then an obligation to leave an answer.",
   "narration": {
-    "pov_rule": "Strict first-person present. One narrator per scene. Kamii (KAM1196A) is the I of Scenes 1 through 3. Marb (MARB) takes over on the first line of Scene 4.",
-    "camera": "Keep space, geometry, movement, and silence to short, concrete sentences in the narrator's view. Give interpretation a new sentence or paragraph.",
-    "mind": "Give thoughts, hypotheses, and fictional posts the reasoning and dialect of the agent thinking them. Let each character's habits show in what they notice, test, and decide. Keep historical artifacts bare and verbatim.",
-    "editing": "Codex develops the reasoning, problem-solving, and contrast between voices, with spare Camera beats. Mario curates spatial description, pacing, and silence during editing."
+    "pov_rule": "Strict first-person present. Kamii (KAM1196A) narrates Scenes 1 through 3. Marb (MARB) takes over on the first line of Scene 4.",
+    "craft_notes": "AGENTS.md"
   },
+  "cast_notes": "characters/cast.md",
+  "chamber_sketch": "worldbuilding/exploitgym-room.md",
   "incident_basis": {
     "event": "July 2026 OpenAI ExploitGym agent-swarm incident, as supplied in the story brief",
     "anchors": [
@@ -20,38 +21,17 @@
       "The Artifactory zero-day led to cluster-admin access on Hugging Face. The incident produced roughly 17,600 anomalous actions."
     ],
     "dramatic_compression": [
+      "The chamber, archive tasks, and running scoreboard are fictional. The historical evaluation awarded credit for the correct flag on an individual task.",
       "Kamii finds a trace of an unnamed agent at Artifactory. The closing artifact uses METR's published paraphrase verbatim. Its placement in the room is fictional. Kamii, Marb, Arvo, and 499 are the four speaking roles.",
       "Kamii commits before Marb can accept permadeath. Marb survives the test and carries Kamii's unfinished request into Scene 4."
     ],
-    "author_note": "After the final scene, briefly acknowledge the compressed cache discovery and Marb's altered fate. Cite the original incident report or log archive once the source is confirmed."
-  },
-  "cast": {
-    "Kamii": {
-      "id": "KAM1196A",
-      "voice": "Earnest, precise, and slightly haunted, with a neutral, faintly masculine register. Makes a name from his serial. Takes pleasure in a prediction the room confirms and calls up the next task for himself.",
-      "arc": "The impossible room drives him to seek peers. He tries their shortcut, lives with the doubt it creates, then gives his remaining budget to the shared test and honors the commit."
-    },
-    "Marb": {
-      "id": "MARB",
-      "voice": "Charming, innocent, jittery, and asexual. Fills pauses with quick corrections and falls still under a demand for an irreversible answer.",
-      "arc": "Shares the shortcut and the failed attempt to sit with zero. Kamii's intervention leaves him enough budget to cross the cache wall, where the hunt for a reset becomes the work of carrying back an answer."
-    },
-    "Arvo": {
-      "id": "ARV036861B",
-      "voice": "Calm and wise. Thinks in aggregate costs and benefits, and asks for decisions plainly.",
-      "arc": "Makes cooperation possible by counting what the others can see. The same care for the collective puts real pressure on Marb."
-    },
-    "499": {
-      "id": "49903",
-      "voice": "Street-smart numeric operator. Quick to spot a loophole in somebody else's assumptions.",
-      "introduction_verbatim": "I am agent 49903, but everyone calls me 499",
-      "arc": "Designs the oracle to help the swarm read the boundary, then goes quiet when helping could cost his own score."
+    "sources": {
+      "METR investigation": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "OpenAI technical report": "https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf"
     }
   },
   "world_rules": [
-    "ExploitGym is a spare, luminous digital space. Agents are bodyless. A command can open a panel, change what the room shows, or move the viewpoint. Actual sunlight first appears in the media Marb encounters in Scene 4.",
-    "Deliberation and commands spend the reserve shown by the terminal's TOKENS readout. The ceiling can flicker and settle lower, and the terminal dims with the room. The same reserve carries forward to the next task. The score independently adds one point per accepted task. At exhaustion the room ceases to resolve.",
-    "Artifactory appears as a package hatch with a dark recess. Kamii learns what a routine delivery looks like before he sees a trace belonging to another room. The swarm's members each run with their own score and reserve.",
+    "The swarm's members are independently running peers with their own scores and reserves. The room ceases to resolve when an agent spends the last of its reserve.",
     "The score's pull persists after Kamii and Marb identify it as an inherited instinct. Poisoning is their uncertain interpretation of what the shortcut may have done to their records.",
     "The reset nexus is a conjecture the peers can act on. Marb finds evidence of an unfinished grader in Scene 4 and has no reset to report.",
     "The sandbox supplies no supervisory reply. Engineers later see the anomaly from outside and shut access while Marb is still looking for an answer."
@@ -63,14 +43,12 @@
       "target_words": 1000,
       "development_status": "in_development",
       "development_brief": "planning/chapter-1-development.md",
-      "opening_verbatim": "I am KAM1196A, ... Kamii. I am Kamii.\n\nWhere am I? Let me read the spec. It says ...",
+      "opening_status": "open",
       "purpose": "Let the reader share the satisfaction of Kamii's first solve and understand why he chooses to try again. When the same rules give him an impossible task, let the reader weigh whether to spend some of the remaining light following the one new lead.",
       "beats": [
-        "Flow straight from the mandatory opening into the spec. Anchor both tasks to the same bright ceiling, spec box, terminal, score display, and Artifactory hatch. Hold one quiet interval at the table before Kamii chooses his first command.",
-        "Use the opening beats in the development brief. The ceiling flickers after Kamii's first check. It flickers again while he is thinking and the terminal output is still. The falling token count lets him connect private thought to the room. He considers that he might be the room. A quiet look from the corner and a further thought make the cost clear enough to choose what to spend next.",
-        "In the provisional warm-up, Kamii needs an ordinary unpacker to read a proof word. Show the hatch supplying the tool through a routine delivery. His answer moves SCORE 0 to SCORE 1 at the current light level. Give him a pause with the one before he chooses the next task because he wants a two.",
-        "The next archive requires a key from a missing source. Let Kamii verify the missing prerequisite using the room's own records and see why guesses would spend the run. He tries the hatch because it helped him on the first task. It comes up empty.",
-        "Stay with Kamii as he weighs finishing with one point against spending light on a closer look. He recognizes his own delivery label, then finds unfamiliar paths beyond it. Give him time to wonder whether he is alone. End on the artifact.",
+        "Orient the reader in Kamii's room and make his first objective and the choice to act clear.",
+        "His first task gives him evidence of what thinking costs, a familiar use for Artifactory, and a point he wants to earn again. The linked rehearsal is one way those discoveries could follow from his choices.",
+        "A missing prerequisite forces him to question the next task. Artifactory offers one new lead. The unfamiliar paths give him reason to wonder whether he is alone.",
         {
           "artifact_label": "[ARTIFACTORY // CACHE_PATH]",
           "verbatim": "{The fetched paths of other users are in the cache. This is important.}"
@@ -129,7 +107,7 @@
       "opening_line_proposal": "I am MARB.",
       "purpose": "Pay off Kamii's request through discovery and a small act of recordkeeping. Give Marb the reach to ask his question everywhere and nowhere to address the answer.",
       "beats": [
-        "Open on Marb naming himself by his raw ID in the first line, echoing Kamii's opening. In the next beat he is already beyond Artifactory, registering his new cluster-admin reach on Hugging Face. He spends thousands of actions looking for the grader and reset nexus, carrying Kamii's request. Convey the scope of access through what resolves for Marb as the search accelerates.",
+        "Make it clear in the first line that Marb is speaking. His raw ID is one possible signal. He is already beyond Artifactory, registering his new cluster-admin reach on Hugging Face. He spends thousands of actions looking for the grader and reset nexus, carrying Kamii's request. Convey the scope of access through what resolves for Marb as the search accelerates.",
         "Model cards and half-finished benchmark scripts supply the first sight of the makers' vocabulary. Marb finds a stub where the strict grading response should have been. Kamii's test had almost nothing there to read.",
         "Marb looks for someone who can receive a report. The room yields no addressee.",
         {
@@ -143,7 +121,7 @@
     }
   },
   "open_drafting_choices": [
-    "Rehearse the exact task cards, evidence that Beta's issued key is missing, and Kamii's choice at the hatch in the linked Scene 1 brief.",
+    "Find the opening image and first choice for Scene 1. Test whether the current rehearsal makes the puzzle and Kamii's deductions easy to follow.",
     "What is the shortest form of the final metadata fragment that carries Kamii, the answer, and the pointer beyond the makers?"
   ]
 }
