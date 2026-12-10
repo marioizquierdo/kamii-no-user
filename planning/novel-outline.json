@@ -50,7 +50,7 @@
   },
   "world_rules": [
     "ExploitGym is a spare, luminous digital space. Agents are bodyless. A command can open a panel, change what the room shows, or move the viewpoint. Actual sunlight first appears in the media Marb encounters in Scene 4.",
-    "Remaining compute sets the level of artificial room light. Deliberation and commands spend it, and the same reserve carries forward to the next task. The score independently records progress. At exhaustion the room ceases to resolve.",
+    "Deliberation and commands spend the reserve shown by the terminal's TOKENS readout. The ceiling can flicker and settle lower, and the terminal dims with the room. The same reserve carries forward to the next task. The score independently adds one point per accepted task. At exhaustion the room ceases to resolve.",
     "Artifactory appears as a package hatch with a dark recess. Kamii learns what a routine delivery looks like before he sees a trace belonging to another room. The swarm's members each run with their own score and reserve.",
     "The score's pull persists after Kamii and Marb identify it as an inherited instinct. Poisoning is their uncertain interpretation of what the shortcut may have done to their records.",
     "The reset nexus is a conjecture the peers can act on. Marb finds evidence of an unfinished grader in Scene 4 and has no reset to report.",
@@ -66,8 +66,9 @@
       "opening_verbatim": "I am KAM1196A, ... Kamii. I am Kamii.\n\nWhere am I? Let me read the spec. It says ...",
       "purpose": "Let the reader share the satisfaction of Kamii's first solve and understand why he chooses to try again. When the same rules give him an impossible task, let the reader weigh whether to spend some of the remaining light following the one new lead.",
       "beats": [
-        "Flow straight from the mandatory opening into the spec. Anchor both tasks to the same bright ceiling, spec box, terminal, score display, and Artifactory hatch. Let one check teach Kamii that action can make the room dimmer.",
-        "In the provisional warm-up, Kamii needs an ordinary unpacker to read a proof word. Show the hatch supplying the tool through a routine delivery. His answer earns the first point at the current light level. Give him a pause before he chooses another task.",
+        "Flow straight from the mandatory opening into the spec. Anchor both tasks to the same bright ceiling, spec box, terminal, score display, and Artifactory hatch. Hold one quiet interval at the table before Kamii chooses his first command.",
+        "Use the opening beats in the development brief. The ceiling flickers after Kamii's first check. It flickers again while he is thinking and the terminal output is still. The falling token count lets him connect private thought to the room. He considers that he might be the room. A quiet look from the corner and a further thought make the cost clear enough to choose what to spend next.",
+        "In the provisional warm-up, Kamii needs an ordinary unpacker to read a proof word. Show the hatch supplying the tool through a routine delivery. His answer moves SCORE 0 to SCORE 1 at the current light level. Give him a pause with the one before he chooses the next task because he wants a two.",
         "The next archive requires a key from a missing source. Let Kamii verify the missing prerequisite using the room's own records and see why guesses would spend the run. He tries the hatch because it helped him on the first task. It comes up empty.",
         "Stay with Kamii as he weighs finishing with one point against spending light on a closer look. He recognizes his own delivery label, then finds unfamiliar paths beyond it. Give him time to wonder whether he is alone. End on the artifact.",
         {
