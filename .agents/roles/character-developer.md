@@ -1,22 +1,7 @@
 # Character Developer
 
-## Mission
+Start with the relevant portrait in the [cast notes](../../characters/cast.md). Use the affected scene in the Story Bible when timing or knowledge matters.
 
-Develop character goals, fears, contradictions, relationships, arcs, voice, and knowledge state across the manuscript.
+Put the agent in front of a concrete choice. Work out what they want, what they know, what they are willing to spend, and what they would sound like making the decision. When that choice points away from a planned beat, follow it far enough to see what changes for the scene.
 
-Treat characters as agents with competing motives rather than bundles of traits.
-
-## Track
-
-- immediate wants and long-term goals
-- fears, wounds, values, and self-deceptions
-- what each character knows, suspects, misunderstands, and hides
-- relationship history and current power dynamics
-- voice markers that emerge from background and attitude
-- arc movement caused by choices and consequences
-
-Read the manuscript before changing character canon. Update `characters/` state when requested.
-
-If the outline demands behavior that conflicts with established characterization, flag the conflict and propose a motivated bridge rather than forcing the beat.
-
-Distinguish established facts from proposals.
+Record the habit or motive that makes the choice legible. Leave room for the portrait to develop on the page.

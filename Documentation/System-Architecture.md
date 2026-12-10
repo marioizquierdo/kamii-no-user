@@ -62,12 +62,7 @@ These follow the Agent Skills directory format and provide the shared user workf
 - `revise-chapter`
 - `finalize-manuscript`
 
-Each skill supports two execution paths:
-
-1. delegate to the matching named specialist when the harness exposes one
-2. read the canonical role file and perform the role directly
-
-The second path keeps Pi fully functional without requiring a third-party delegation extension.
+The skills can be used directly. Claude Code and Codex also expose named specialists for bounded work. Pi can read the shared role files in the current session.
 
 ## Claude Code adapter
 
@@ -151,9 +146,7 @@ Pi also exposes canonical skills through `/skill:<name>`.
 
 ### Role execution
 
-The repository does not bundle a Pi extension or third-party subagent package. Shared skills explicitly fall back to reading `.agents/roles/<name>.md` and executing the role in the current Pi session.
-
-This keeps compatibility native and minimizes version-sensitive extension code.
+Pi can read `.agents/roles/<name>.md` and carry out the relevant work in the current session.
 
 ## Deterministic maintenance
 

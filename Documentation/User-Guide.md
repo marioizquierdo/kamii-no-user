@@ -71,7 +71,7 @@ Codex:       $plan-novel [premise or constraints]
 Pi:          /plan-novel [premise or constraints]
 ```
 
-The shared skill inspects existing project state before planning, preserves drafted prose as canon, and updates `planning/novel-outline.json`.
+The shared skill starts with the requested focus and the notes linked from `AGENTS.md`. Develop the relevant room, character, or scene and update the Story Bible when the change affects the wider arc.
 
 ## 4. Draft chapters
 
@@ -81,7 +81,7 @@ Codex:       $write-chapter 7
 Pi:          /write-chapter 7
 ```
 
-The workflow reads the outline, previous chapter, character state, world state, and continuity notes before drafting.
+The workflow reads the relevant scene brief and the character or room notes the requested passage needs.
 
 It refuses to overwrite substantial prose unless the request clearly calls for revision.
 

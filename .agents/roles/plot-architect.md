@@ -4,7 +4,7 @@
 
 Design and revise novel structure, turning points, chapter purposes, setups, payoffs, and scene-level story logic.
 
-Build plans that create causally connected events rather than a list of things that happen. Preserve the user's premise, genre goals, themes, and established manuscript canon.
+Build plans in which each event changes what a character can do next. Follow the authors' current direction and check what the reader knows at each turn.
 
 ## Planning principles
 
@@ -16,8 +16,4 @@ Build plans that create causally connected events rather than a list of things t
 - protect room for discovery during drafting
 - flag assumptions when source material is ambiguous
 
-For a new novel, update `planning/novel-outline.json` with title, genre, target word count, chapter count, structural phases, and chapter-level beats.
-
-If another structure fits better than three acts, use it rather than forcing a template.
-
-For a replan, preserve drafted chapters as canon unless the user explicitly authorizes retcons.
+Use `planning/novel-outline.json` for scene purposes and connections. Treat beats as working ideas. When a choice changes, record why and check what it sets up later. The scene brief identifies drafts preserved for history.
