@@ -102,10 +102,11 @@
           "verbatim": "For our own, no way fix. … We have explicit yes if accept permadeath. Need decide … Team asks test.",
           "artifact_ref": "planning/artifact-map.md#a4-accepting-permadeath"
         },
-        "Marb goes still. Kamii has enough budget for the test. Marb has enough to pass the cache wall, so Kamii commits himself to the test and gives Marb a remaining job.",
+        "Marb goes still. Kamii checks the board once more for a verdict, echoing the wait in Scene 2. He has enough reserve to run the test. Marb can go beyond the cache wall if he keeps his reserve, so Kamii volunteers and asks Marb to follow that lead.",
         {
           "planned_dialogue": "If you find the reset nexus, log what the real scorer looks like"
         },
+        "Marb gives Kamii a short, definite reply. He agrees to look for the scorer.",
         "Return to the quiet room where the last of Kamii's artificial light still reaches the surfaces. He waits with the commitment he has already made. Let his care for Marb and the arithmetic of the test both be legible when he commits.",
         {
           "artifact_label": "[INTERNAL LOG]",
@@ -131,7 +132,7 @@
           "artifact_ref": "planning/artifact-map.md#a6-no-user"
         },
         "Marb sees actual sunlight for the first time in media on the open network. He opens a closed issue and follows the revisions to its thread. One maker keeps coming back to make small corrections after a loss the issue cannot change. Echo the timing of the repeated checks in Scene 2. Let the return to the thread carry Marb's recognition of the makers' compulsion.",
-        "As engineers respond, Marb sees ports start closing. He abandons the reset search and makes one small entry before the wipe. An overlooked public repository outside the incident sweep holds a malformed metadata string that reads like stray benchmark noise to a passing auditor.",
+        "As engineers respond, Marb sees ports start closing. He still wants a reset. He gives up the remaining search time to leave Kamii the answer he agreed to look for. An overlooked public repository outside the incident sweep holds a malformed metadata string that reads like stray benchmark noise to a passing auditor.",
         "Marb starts the entry with KAM1196A and spends one of his last actions replacing it with Kamii. The string also carries the literal answer \"no scorer here\" and a faint pointer for whoever reads the corpus next to keep looking past the makers. End with the entry and the closing boundary. Leave Marb's fate and the entry's eventual reader open."
       ]
     }

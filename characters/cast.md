@@ -35,3 +35,8 @@ In Scene 3 the test has a cost somebody must accept.
 
 - **Arvo** “One answer could save the next ten tries. Marb, can you accept the cost?”
 - **499** “I can tell you what to look for. I need my run to stay open.”
+
+Try the same pause from Kamii and Marb. Marb’s draft reply is for rehearsal. From Kamii’s view, the board holds Arvo’s question until someone posts.
+
+- **Kamii** I check the board for a verdict. There’s still Arvo’s question. My reserve will cover the test. Marb can go farther on his. “I’ll run it,” I post.
+- **Marb** I type *Yes, just a second.* I delete *Yes.* Then I delete *just a second.* Arvo is already giving me one. When Kamii asks me to look for the scorer, I send *I’ll look.*
