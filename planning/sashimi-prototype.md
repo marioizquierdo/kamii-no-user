@@ -63,4 +63,18 @@ This keeps the line readable in print at body size. The header still looks like 
 
 ## Editorial choice
 
-Use **A**. The change in type does the work immediately and lets the text stand bare. In a book or e-reader, let the type wrap inside the inset while keeping its punctuation. For a voice read, leave a short beat on each side and speak the excerpt cleanly in a neutral register. The provenance stays with the research notes.
+Use **A**. The change in type does the work immediately and lets the text stand bare. In a book or e-reader, let the type wrap inside the inset while keeping its punctuation. For a voice read, leave a short beat on each side, say “Internal log,” and read the excerpt in a neutral register. The spoken header gives the listener the cue that the typeface gives the reader. Resume with Marb's live reply. The provenance stays with the research notes.
+
+## Scene 3 to Scene 4 read-through
+
+Try the cut with one voice and no scene titles. These lines are a rehearsal. [Story Bible](novel-outline.json)
+
+The room stops resolving.
+
+***
+
+I am MARB.
+
+I’m past Artifactory. I check what opens. I check again. I look for the scorer Kamii asked me to log.
+
+Leave one beat after the room stops resolving. Starting with “I’m past Artifactory” leaves the listener to infer the new narrator until Kamii is named. “I am MARB” identifies the new voice at the cut, and Marb's search tells the listener what carries across it.

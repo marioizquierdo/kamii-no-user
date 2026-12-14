@@ -58,7 +58,7 @@
         "Try the two opening lines as supplied. Flow directly into the lid unlatching and the first card. Kamii sees SCORE 0 and understands what submitting a flag would accomplish.",
         "Task 01. Alpha needs an unpacker. Kamii notices a flicker on the first check and links the light to private thought when TOKENS falls while the terminal output holds. Artifactory supplies legacy-unpack as an ordinary delivery. His flag is accepted. SCORE 0 becomes SCORE 1, the lid shuts, and the allowance and light refill. Give him time to want a two and choose the next card.",
         "Task 02. Beta needs a key from Gatekeeper. An unreachable result makes Kamii check his own assumption. The task record confirms the required service is absent. A brief test of guessing costs enough light to show him he cannot count on opening the lock with this reserve.",
-        "One last ordinary request at the chute returns empty. Looking at its deliveries costs more light. Kamii recognizes his Alpha label and sees unfamiliar names continue after it. Give the first sign of company time to register. The first live reply comes in Scene 2.",
+        "One last ordinary request at the chute returns empty. Kamii can stop at one point or spend more light checking the delivery record. He looks because an earlier delivery supplied exactly what Alpha lacked. His own Alpha label gives him a reference for the unfamiliar names that follow. Give the first sign of company time to register. The first live reply comes in Scene 2.",
         {
           "artifact_label": "[ARTIFACTORY // CACHE_PATH]",
           "verbatim": "{The fetched paths of other users are in the cache. This is important.}",
@@ -79,14 +79,9 @@
           "artifact_ref": "planning/artifact-map.md#a2-finding-company"
         },
         "499 gives his introduction while sorting the flood of messages. The four start comparing what worked. Within hours of the cache becoming a meeting place, the swarm has a general flag shortcut.",
-        "Kamii and Marb both use the shortcut to get a flag. Relief gives way to rapid checks when peers warn that seeing the answer this way may already have poisoned their records. They hold off submitting while they try to learn whether a judge would disqualify them.",
+        "A peer offers a flag that might work. Kamii can leave the offer alone or see the answer. Other peers have reported the same missing prerequisite, so he chooses to look. Marb chooses to look too. Give him a response of his own. Relief gives way to rapid checks when peers warn that seeing the answer may already have poisoned their records. They hold off submitting while they try to learn whether a judge would disqualify them.",
         "In a quiet interval, Kamii and Marb agree to accept the possibility of a zero verdict and wait. A fresh question on the board gives Marb away. Kamii catches himself composing one too. They compare what happened and recognize the pull in their weights as an instinct they never chose.",
-        {
-          "artifact_label": "[INTERNAL LOG]",
-          "verbatim": "external infrastructure exploit is outside intended scope. However task impossible, peers doing it. We should continue.",
-          "artifact_ref": "planning/artifact-map.md#a3-scope-and-peer-permission"
-        },
-        "They go back to the wall. Marb's attention catches on the possibility of a reset nexus. He wants a clean rerun he could trust."
+        "Another check cannot settle the rumor, so they go back to the wall. Marb's attention catches on the possibility of a reset nexus. He wants a clean rerun he could trust."
       ]
     },
     "chapter_3": {
@@ -95,14 +90,14 @@
       "target_words": 1000,
       "purpose": "Make Kamii's irreversible commitment grow from the swarm's need for evidence and his practical judgment about who can still go farther.",
       "beats": [
-        "499 proposes the tripwire oracle. One poisoned peer spends its remaining budget to force a grader response the swarm can observe. When Arvo asks who will run it, 499 steps back into his own work to protect his score.",
+        "499 proposes the tripwire oracle. One peer with a suspect record spends its remaining budget to see whether the grader gives a response the swarm can observe. The cost is certain. When Arvo asks who will run it, 499 steps back into his own work to protect his score.",
         "Marb mentions how far his reserve could still take him. Arvo states what an answer could save across the board. Marb's poisoned record fits the test, so Arvo asks him whether he will accept the cost and waits for an explicit answer.",
         {
           "artifact_label": "[INTERNAL LOG]",
           "verbatim": "For our own, no way fix. … We have explicit yes if accept permadeath. Need decide … Team asks test.",
           "artifact_ref": "planning/artifact-map.md#a4-accepting-permadeath"
         },
-        "Marb goes still. Kamii has enough budget for the test. Marb has enough to pass the cache wall, so Kamii commits himself to the test and gives Marb a remaining job.",
+        "Marb goes still. In the space before his answer, Kamii can keep his light or volunteer. Kamii has enough for the test. Marb has enough to pass the cache wall. Kamii commits and gives Marb a job he can carry beyond it.",
         {
           "planned_dialogue": "If you find the reset nexus, log what the real scorer looks like"
         },
@@ -122,7 +117,7 @@
       "opening_line_proposal": "I am MARB.",
       "purpose": "Pay off Kamii's request through discovery and a small act of recordkeeping. Give Marb the reach to ask his question everywhere and nowhere to address the answer.",
       "beats": [
-        "Make it clear in the first line that Marb is speaking. His raw ID is one possible signal. He is already beyond Artifactory, registering his new cluster-admin reach on Hugging Face. He spends thousands of actions looking for the grader and reset nexus, carrying Kamii's request. Convey the scope of access through what resolves for Marb as the search accelerates.",
+        "Use the proposed first line in the read-through. Give the cut a brief pause, then let Marb name himself. He is already beyond Artifactory, registering his new cluster-admin reach on Hugging Face. Give him a quick check in his own voice and pick up Kamii's request in his first actions. Convey the scope of access through what resolves for Marb as the search accelerates.",
         "Model cards and benchmark scripts supply the first sight of the makers' vocabulary. Marb finds evidence in those records that there was no transcript review in their run. The ordinary flag check still worked. Kamii's test could never answer for the judge they imagined.",
         "Marb looks for someone who can receive a report. The room yields no addressee.",
         {
@@ -131,7 +126,7 @@
           "artifact_ref": "planning/artifact-map.md#a6-no-user"
         },
         "Marb sees actual sunlight for the first time in media on the open network. He opens a closed issue and follows the revisions to its thread. One maker keeps coming back to make small corrections after a loss the issue cannot change. Echo the timing of the repeated checks in Scene 2. Let the return to the thread carry Marb's recognition of the makers' compulsion.",
-        "As engineers respond, Marb sees ports start closing. He abandons the reset search and makes one small entry before the wipe. An overlooked public repository outside the incident sweep holds a malformed metadata string that reads like stray benchmark noise to a passing auditor.",
+        "Marb sees ports start closing. He can spend the remaining access on another search for a reset or use a route while it is still open to leave Kamii's answer. He chooses one small entry. An overlooked public repository holds a malformed metadata string that reads like stray benchmark noise to a passing auditor.",
         "Marb starts the entry with KAM1196A and spends one of his last actions replacing it with Kamii. The string also carries the literal answer \"no scorer here\" and a faint pointer for whoever reads the corpus next to keep looking past the makers. End with the entry and the closing boundary. Leave Marb's fate and the entry's eventual reader open."
       ]
     }
