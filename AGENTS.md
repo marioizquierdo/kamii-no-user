@@ -21,7 +21,7 @@ The agents are bodyless. A shift in attention moves the view. Keep their knowled
 Use strict first-person present. Kamii (`KAM1196A`) narrates Scenes 1–3. Cut when his room ceases to resolve. Make it clear from the first line of Scene 4 that Marb (`MARB`) is speaking.
 
 - **Camera.** Use short, concrete sentences for space, movement, and silence. Begin a new sentence or paragraph when observation turns into interpretation. Mario shapes these beats and their pacing in the edit.
-- **Mind.** Codex develops the agents' reasoning and distinct voices. Follow what this agent notices, expects, tries, and makes of the result.
+- **Mind.** Codex develops the agents' reasoning and distinct voices. Let Kamii speak conversationally as he explains why a guess makes sense, thinks through the result, and decides what to do next. Give an idea enough room to develop before introducing the next one. [Alpha read-aloud test](planning/alpha-voice-test.md)
 
 Listen for where a reader loses their picture of the room, the character's goal, or the reason for a choice. Give revisions room to change the plan.
 
