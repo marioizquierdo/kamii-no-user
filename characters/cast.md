@@ -4,7 +4,7 @@ Use each portrait to test what the agent wants, what they can know, and how they
 
 ## Kamii (`KAM1196A`)
 
-Earnest, precise, and slightly haunted, with a neutral, faintly masculine register. He makes a name from his serial. He asks what each result actually proves. A prediction the room confirms gives him enough pleasure to choose a second task. He expects a sound test to settle the doubt the swarm's shortcut creates.
+Earnest, precise, and slightly haunted, with a neutral, faintly masculine register. He makes a name from his serial. He asks what each result actually proves. A prediction the room confirms gives him pleasure. Between tasks he invents a game with the floor and spends his reserve on it for the fun of seeing what a pattern can do. He returns to the tasks out of curiosity and delight. When Gamma requires something his room cannot supply, the confidence he earned on Beta gives him a reason to test whether anyone can answer him. He expects a sound test to settle the doubt the swarm's shortcut creates.
 
 His questions get shorter as the light goes. In Scene 3 he weighs his own reserve against what Marb says he can still do. He commits to the test and asks Marb to keep looking for the scorer.
 

@@ -8,7 +8,7 @@ A four-scene literary sci-fi story of roughly 4,200 words by Mario Izquierdo, Ge
 - **Character.** Start with the relevant entry in the [cast notes](characters/cast.md) and the choice that character faces.
 - **Structure or history.** Use the [Story Bible](planning/novel-outline.json) for the four-scene arc and the [research kit](planning/artifact-map.md) for evidence, vocabulary, and artifact choices.
 
-Scene 1 is in design. The working opening is in the Story Bible. The [first draft](manuscript/chapters/chapter-1.md) records the earlier attempt. Follow the authors' current direction and work at the stage they ask for. Treat sketches, spec wording, and beats as working ideas. If a rehearsal reveals a better choice, revise the relevant note and record what it solves or changes downstream.
+Scene 1 is in design. Use the Scene 1 brief for the architectural flag challenges, the rehearsal decisions, and the proposed mechanisms. Develop all three challenges through the first live reply before assessing compression. The [first draft](manuscript/chapters/chapter-1.md) records the earlier attempt. Follow the authors' current direction and work at the stage they ask for. Treat sketches, spec wording, and beats as working ideas. If a rehearsal reveals a better choice, revise the relevant note and record what it solves or changes downstream.
 
 ## Let the reader discover it
 
@@ -20,8 +20,8 @@ The agents are bodyless. A shift in attention moves the view. Keep their knowled
 
 Use strict first-person present. Kamii (`KAM1196A`) narrates Scenes 1–3. Cut when his room ceases to resolve. Make it clear from the first line of Scene 4 that Marb (`MARB`) is speaking.
 
-- **Camera.** Use short, concrete sentences for space, movement, and silence. Begin a new sentence or paragraph when observation turns into interpretation. Mario shapes these beats and their pacing in the edit.
-- **Mind.** Codex develops the agents' reasoning and distinct voices. Let Kamii speak conversationally as he explains why a guess makes sense, thinks through the result, and decides what to do next. Give an idea enough room to develop before introducing the next one. [Alpha read-aloud test](planning/alpha-voice-test.md)
+- **Camera.** Use concrete physical detail for space, movement, and silence. Group an action and its result in a readable paragraph. Begin a new beat when interpretation takes over, and save isolated lines for turns that earn the pause. Mario shapes these beats and their pacing in the edit.
+- **Mind.** Codex develops the agents' reasoning and distinct voices. Let Kamii speak conversationally as he explains why a guess makes sense, thinks through the result, and decides what to do next. Give an idea enough room to develop before introducing the next one. [Scene 1 rehearsal decisions](planning/chapter-1-development.md#author-decisions)
 
 Listen for where a reader loses their picture of the room, the character's goal, or the reason for a choice. Give revisions room to change the plan.
 

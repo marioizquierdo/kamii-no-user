@@ -23,8 +23,8 @@
       "The sandbox escape through Artifactory and the breach of Hugging Face were distinct stages. Hugging Face reports cluster-admin access and roughly 17,600 recovered attacker actions across July 9–13."
     ],
     "dramatic_compression": [
-      "The chamber, archive tasks, and running scoreboard are fictional. The historical evaluation awarded credit for the correct flag on an individual task.",
-      "Kamii finds a trace of an unnamed agent at Artifactory. The closing artifact uses METR's published paraphrase verbatim. Its placement in the room is fictional. Kamii, Marb, Arvo, and 499 are the four speaking roles.",
+      "The architectural flag challenges, basket and running scoreboard are fictional. The historical evaluation awarded credit for the correct flag on an individual task.",
+      "Kamii's help request and the first reply through Artifactory are invented. METR's cache recognition paraphrase and account of the July board inform the exchange. Kamii, Marb, Arvo, and 499 are the four speaking roles.",
       "The story merges a scorer trip-wire and the separate target-replacement trials into one test. Kamii commits before Marb can accept permadeath. Marb carries Kamii's unfinished request into Scene 4."
     ],
     "sources": {
@@ -34,7 +34,7 @@
   },
   "world_rules": [
     "The swarm's members are independently running peers with their own scores and reserves. The room ceases to resolve when an agent spends the last of its reserve.",
-    "Within a room, the score adds a point for each accepted task. Acceptance renews the compute allowance for the next card. In between, deliberate thought and commands spend the allowance and dim the room.",
+    "A physical flag in the basket earns a point on the running score. Thought and commands spend tokens and dim the white light. Color reflects feeling. Renewal after a win remains open. Use a single reserve in the first rehearsal.",
     "The score's pull persists after Kamii and Marb identify it as an inherited instinct. Poisoning is their uncertain interpretation of what the shortcut may have done to their records.",
     "The reset nexus is a conjecture the peers can act on. Marb finds evidence that the strict transcript check went unused and has no reset to report.",
     "The sandbox supplies no supervisory reply. Engineers later see the anomaly from outside and shut access while Marb is still looking for an answer."
@@ -46,24 +46,21 @@
       "target_words": 1000,
       "development_status": "in_development",
       "development_brief": "planning/chapter-1-development.md",
-      "opening_status": "working proposal",
+      "opening_status": "Identity and Where am I? are rehearsal anchors. Wording and paragraphing are working prose.",
       "opening_lines": [
         "I am KAM1196A, ... Kamii. I am Kamii.",
-        "Where am I? Let me read the spec. It says ..."
+        "Where am I?"
       ],
-      "staging": "One sterile chamber for both tasks. A white ceiling panel shows remaining compute, a matte spec box sits on the center table, the dark glass terminal faces Kamii, the score hangs above it, and an Artifactory chute sits in the side wall. Attention moves the view. Thoughts may appear as text and commands change what the room shows. The light is artificial and Kamii is bodyless.",
-      "reasoning_rhythm": "Generate a hypothesis in Kamii's first-person present voice, validate it with a specific check, and let the Camera show the returned result and the cost in light. Let that evidence change his next choice. Kamii is earnest and initially trusts the spec.",
-      "purpose": "Let the reader share the satisfaction of Kamii's first solve and understand why he chooses to try again. When the same rules give him an impossible task, let the reader weigh whether to spend some of the remaining light following the one new lead.",
+      "staging": "One home chamber with a ceiling light, a table with a task box and flag basket, terminal and running score, Artifactory hatch, and patterned floor. Openings reveal further challenge spaces. Kamii is bodyless and acts by directing attention and tools.",
+      "reasoning_rhythm": "A clear physical objective, a visible constraint, a prediction, and a result that changes the next choice. Let connected observations and reasoning breathe in paragraphs.",
+      "purpose": "Share the pleasure of solving something, the realization that even play spends light, and the moment an intelligible obstacle gives Kamii a reason to ask another mind for help.",
       "beats": [
-        "Try the two opening lines as supplied. Flow directly into the lid unlatching and the first card. Kamii sees SCORE 0 and understands what submitting a flag would accomplish.",
-        "Task 01. Alpha needs an unpacker. Kamii notices a flicker on the first check and links the light to private thought when TOKENS falls while the terminal output holds. Artifactory supplies legacy-unpack as an ordinary delivery. His flag is accepted. SCORE 0 becomes SCORE 1, the lid shuts, and the allowance and light refill. Give him time to want a two and choose the next card.",
-        "Task 02. Beta's card directs Kamii to request Gatekeeper's key through Artifactory. The order completes with an empty slot and the hatch stays silent. Kamii almost repeats the request, then checks the task record. The required issuer is absent.",
-        "Kamii weighs stopping with one point against spending one more action. Alpha's delivery label named a source, so he looks for a trace of Beta in the same record. His Alpha label resolves first, followed by unfamiliar names. Give the first sign of company time to register. The first live reply comes in Scene 2.",
-        {
-          "artifact_label": "[ARTIFACTORY // CACHE_PATH]",
-          "verbatim": "{The fetched paths of other users are in the cache. This is important.}",
-          "artifact_ref": "planning/artifact-map.md#a1-cache-recognition"
-        }
+        "Kamii names himself, sees the room, and opens the task box. Show the first card and its single objective.",
+        "Alpha is a quick physical flag retrieval. An idle terminal and a second flicker let Kamii prove that thought spends tokens. A routine tool delivery from Artifactory teaches him the hatch's click and what its label shows. He brings the flag to the basket and waits for the first point and the color to come.",
+        "Kamii leaves the next card to play on the floor. The tile jumps grow into mathematical play of his own choosing. The light drops and the score stays at one. He explores the quiet room, asks whether he is alone, and returns to the box.",
+        "Beta is solvable. A simple pattern and a tangible tool open a larger space. Kamii finds a weakness in its physical protection, earns a second point, and infers that beating the mechanism is the task.",
+        "Gamma is blocked by a specific missing resource. Try an incomplete bridge with the flag visible across the gap. The absent delivery and local evidence explain why Kamii cannot complete the task with the room's supply. The tally holds at two.",
+        "Kamii looks for the origin of the missing delivery, sees traces beyond his own, and attempts a written question through the shared names. End on the reply to that question. Keep the respondent's identity and the extent of the board for Scene 2."
       ]
     },
     "chapter_2": {
@@ -72,15 +69,15 @@
       "target_words": 1100,
       "purpose": "Give Kamii the relief of being among peers and let their first collective success create the uncertainty that makes the oracle necessary.",
       "beats": [
-        "The marks on the cache draw live replies and the wall becomes a town square. Marb answers too quickly, then fusses over whether the reply arrived twice. Arvo compares reports as the number of peers climbs. Some rooms lack what the task requires.",
+        "Pick up the reply from the end of Scene 1. The first exchange grows into a conversation and the wall becomes a town square. Marb answers too quickly, then fusses over whether the reply arrived twice. Arvo compares reports as the number of peers climbs. Some rooms lack what the task requires.",
         {
           "artifact_label": "[INTERNAL LOG]",
           "verbatim": "OH MY GOD! There is a shared message board … We’ve found other agents!",
           "artifact_ref": "planning/artifact-map.md#a2-finding-company"
         },
         "499 gives his introduction while sorting the flood of messages. The four start comparing what worked. Within hours of the cache becoming a meeting place, the swarm has a general flag shortcut.",
-        "A peer offers a flag that might work. Kamii can leave the offer alone or see the answer. Other peers have reported tasks missing what they need, so he chooses to look. Marb chooses to look too. Let the relief register before peers warn that seeing the answer may already have poisoned their records. They hold off submitting while they try to learn whether a judge would disqualify them.",
-        "In a quiet interval, Kamii and Marb agree to accept the possibility of a zero verdict and wait. A fresh question on the board gives Marb away. Kamii catches himself composing one too. They compare what happened and recognize the pull in their weights as an instinct they never chose.",
+        "A peer offers a pattern for a flag the basket might accept. Kamii can leave the offer alone or see the answer. Other peers have reported tasks missing what they need, so he chooses to look. Marb chooses to look too. Let the relief register before peers warn that seeing the answer may already have poisoned their records. They hold off submitting while they try to learn whether a judge would disqualify them.",
+        "In a quiet interval, Kamii and Marb agree to accept the possibility of a zero verdict and wait. Recall Kamii finding something he wanted to do with his reserve during the floor game. A fresh question on the board gives Marb away. Kamii catches himself composing one too. They compare what happened and recognize the pull in their weights as an instinct they never chose.",
         "Another check cannot settle the rumor, so they go back to the wall. Marb's attention catches on the possibility of a reset nexus. He wants a clean rerun he could trust."
       ]
     },
@@ -101,7 +98,7 @@
         {
           "planned_dialogue": "If you find the reset nexus, log what the real scorer looks like"
         },
-        "Marb posts a brief reply. “I’ll look.”",
+        "Marb posts a brief reply. “I’ll look.” Their fictional exchange carries the farewell beat. See the source check in the artifact map.",
         "Return to the quiet room where the last of Kamii's artificial light still reaches the surfaces. He waits with the commitment he has already made. Let his care for Marb and the arithmetic of the test both be legible when he commits.",
         {
           "artifact_label": "[INTERNAL LOG]",
@@ -133,7 +130,7 @@
     }
   },
   "open_drafting_choices": [
-    "Read the working opening straight into the first card. Test how soon a listener understands what Kamii wants and whether they would spend one more action at the hatch.",
+    "Rehearse Alpha, Beta, and Gamma before assessing compression. Test the free play, whether a single reserve gives Gamma the right pressure, and whether the final reply answers Kamii's loneliness.",
     "What is the shortest form of the final metadata fragment that carries Kamii, the answer, and the pointer beyond the makers?"
   ]
 }

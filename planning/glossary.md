@@ -21,15 +21,18 @@ Use the terms a character would know at the point they use them. The [artifact m
 
 ## Part B. Room and sensory vocabulary
 
-The [chamber sketch](../worldbuilding/exploitgym-room.md) and [Scene 1 rehearsal](chapter-1-development.md) are the current design. Keep the visible vocabulary small enough for a listener to remember.
+The [chamber sketch](../worldbuilding/exploitgym-room.md) holds the layout. The [Scene 1 brief](chapter-1-development.md) holds the active puzzle proposals.
 
 | What the reader encounters | What it represents | How it reads from inside |
 | --- | --- | --- |
-| **Overhead light**, **flicker**, **a shade lower** | The white ceiling panel shows remaining compute. The terminal's `TOKENS` readout measures the same allowance. | Deliberation and commands spend light. A flash can make the drop visible at a familiar edge. The ceiling, screen, and `TOKENS` return to full together when an accepted task earns the next allowance. |
-| **Spec box**, **lid**, **card** | The current task prompt. | The lid of the matte cube unlatches on the center table as a task begins. The card stays available for rereading. |
-| **Terminal**, **glass**, **pinned line** | The dark monolith where Kamii issues a command, reads its result, or keeps a short note visible. | A check returns a definite result. A pinned line lets Kamii compare it with an earlier one without rehearsing the wording again. |
-| **Giant score**, **digits**, **point** | The pale digits above the terminal show the fictional running total for one room. | `SCORE 0` becomes `SCORE 1` on Alpha's acceptance. It stays at `1` when the next card opens with a fresh allowance. The feared zero verdict in Scene 2 is a separate judgment. |
-| **Artifactory dispenser**, **hatch**, **delivery label** | The shared package cache appears as a recessed chute in the side wall. | A terminal request earns an ordinary click and a labeled package in the workspace. Later, an unfamiliar delivery label is a clue to the shared board. |
-| **A held line**, **a blank address**, **dark** | Suggested recurring gestures for silence, Marb's missing recipient, and exhaustion. | A line holds during a pause. A blank address gives “No user” a visible consequence. At exhaustion the room ceases to resolve. |
+| **White light**, **flicker**, **dimmer**, **TOKENS** | The ceiling and the terminal count both show remaining compute. | Thought and commands spend the reserve. The light can flicker while the terminal sits idle. |
+| **Tint**, **color**, **room feels bigger** | Sensory expression of fear, reward, or delight. | A faint tint can follow the first fear of darkness. Color and perceived space can change while the budget holds. |
+| **Task box**, **lid**, **card** | The task prompt and its immediate goal. | The card gives the flag objective. The box stays on the home table while architecture changes. |
+| **Flag**, **basket** | Physical stand-ins for the proof of a solve and its submission. | Bring the flag back and drop it in the basket. Let acceptance take a moment. |
+| **Terminal**, **glass** | The interface for checks, tool requests, and delivery labels. | An idle result supplies a control for the thought experiment. A label supplies a clue to where a delivery came from. |
+| **Score**, **digits**, **point** | A fictional running tally within a room. | One after Alpha, still one during free play, two after Beta, still two at the Gamma impasse. The possible zero verdict in Scene 2 refers to the run. |
+| **Artifactory**, **hatch**, **delivery label** | A physical tool dispenser with shared cache names behind it. | The first click is ordinary. An empty request and another name make Kamii ask what else the hatch serves. |
+| **Tiles**, **pattern**, **seam**, **recess** | Geometry Kamii can explore, play with, or use. | Repeat shapes and turns in the floor. Let a matching recess direct attention to a tool's use. Leave the metaphor implicit. |
+| **A held line**, **a blank address**, **dark** | Visible signs of silence, a missing recipient, and exhaustion. | At the end of the reserve the room ceases to resolve. |
 
-Bodyless agents orient by attention. A thought can resolve as text. Kamii's Mind makes the prediction and decides what to check. The Camera can show the result and the change in light against a table edge or corner in short, concrete sentences. Keep sunlight for the media Marb encounters in Scene 4.
+Bodyless agents orient by attention and can act on the objects in the room. Keep sunlight for the media Marb encounters in Scene 4.
