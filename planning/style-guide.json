@@ -2,10 +2,10 @@
   "voice": "first_person_limited",
   "tense": "present",
   "pov_character": "One first-person I per scene. Kamii (KAM1196A) in Scenes 1–3. Marb (MARB) from the very first line of Scene 4.",
-  "tone": "Spare, earnest, and slightly haunted. Let dry humor come from the predicament. Keep the ending quiet and eerie.",
+  "tone": "Conversational, curious, and slightly haunted. Give the architecture room to register. Let delight and dry humor come from what the agent discovers. Keep the ending quiet and eerie.",
   "style_notes": [
     "Use AGENTS.md for the Camera, Mind, editing roles, and treatment of verbatim artifacts.",
-    "Let a first-time listener picture the room, recognize the goal, and follow what each result makes the agent try next. Keep opening lines and example beats open to discovery.",
+    "Let a first-time listener picture the room, recognize the flag and its protection, and follow what each result makes the agent try next. Group related action and observation into paragraphs. Save isolated lines for sharp turns.",
     "Stage the breach through its consequences for Marb's access and search. Let the closing ports and the small entry carry the ending.",
     "Use scene word targets as pacing guides. Keep the pauses that give a choice time to register."
   ],

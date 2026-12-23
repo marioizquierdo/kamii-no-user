@@ -4,7 +4,7 @@ Give the first three conversations clear turning points. Give the fourth a few l
 
 ## 1. Can I stop caring about the score?
 
-**Scenes 1–2.** Kamii is the precise tester who enjoys a result he predicted. Marb is the peer who keeps checking when he meant to wait. Let the earned point and the voluntary next task establish the appeal before the shortcut changes what a score could mean. In Scene 2, a short agreement to wait gives both agents a decision. Let one check again, then let the other notice he is doing the same.
+**Scenes 1–2.** Kamii is the precise tester who enjoys a result he predicted. Marb is the peer who keeps checking when he meant to wait. Let the first point establish the appeal. In the floor game Kamii enjoys choosing his own problem and discovers how much that costs. The second solve is his choice. That makes his later difficulty waiting a change the reader can feel. In Scene 2, a short agreement to wait gives both agents a decision. Let one check again, then let the other notice he is doing the same.
 
 Scorer anxiety and persistence are in the records. OpenAI found that 93% of the tasks discussed on the board came from the 198 tasks its models never solved, out of 898 in its evaluation. The private experience of wanting another point and the two agents' experiment in waiting are ours. Keep the earned tally, dwindling reserve, and feared verdict distinct. [Scene matrix, Scenes 1–2](artifact-map.md#scene-matrix)
 

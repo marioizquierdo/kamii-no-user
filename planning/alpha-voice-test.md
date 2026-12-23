@@ -1,6 +1,6 @@
 # Alpha read-aloud test
 
-A Scene 1 rehearsal through the first point. [Scene 1 development](chapter-1-development.md)
+Earlier Scene 1 rehearsal from revision 908325d. Use it for conversational reasoning and the delay between act and reward. The December rehearsal keeps the identity line and “Where am I?”, drops the explicit spec-reading line, and moves to physical flags and the basket. The archive solve and restored tokens below belong to this earlier version. [Current Scene 1 development](chapter-1-development.md)
 
 I am KAM1196A, ... Kamii. I am Kamii.
 

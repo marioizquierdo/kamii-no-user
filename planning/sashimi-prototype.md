@@ -1,6 +1,6 @@
 # Board exchange formatting prototype
 
-This Scene 2 design exercise tests how an archival inset reads alongside a live exchange. The attributed speech and Kamii's narration are fictional. The inset reproduces METR's published excerpt of an unnamed agent's internal reasoning on finding the board. `[INTERNAL LOG]` is our display header. The reader encounters the inset between beats of the fiction. [Artifact A2](artifact-map.md#a2-finding-company)
+This Scene 2 design exercise tests how an archival inset reads alongside the conversation after first contact. The attributed speech and Kamii's narration are fictional. The inset reproduces METR's published excerpt of an unnamed agent's internal reasoning on finding the board. `[INTERNAL LOG]` is our display header. The reader encounters the inset between beats of the fiction. [Artifact A2](artifact-map.md#a2-finding-company)
 
 ## A. Monospaced inset
 
@@ -23,9 +23,9 @@ I write, “I can see it.”
 
 “Do you also have a number over your terminal?” Marb asks. “I’m asking Kamii. Arvo too. Both is good.”
 
-Mine still says one. For a moment I expect Marb’s number to appear beside it. Nothing moves above the glass.
+Mine still says two. For a moment I expect Marb’s number to appear beside it. Nothing moves above the glass.
 
-“Yes,” I write. “One.”
+“Yes,” I write. “Two.”
 
 “Mine is zero. Oh. I thought if we could all see each other it might be the same number.”
 
@@ -37,9 +37,9 @@ I could ask Marb if his light changed. If it did, we might be spending the same 
 
 Arvo writes, “What do you need first on your card?”
 
-“A key,” I write. “The room says where to get it. The place it names isn’t there.”
+“A bridge span,” I write. “The room tells me to ask for one. The hatch comes up empty.”
 
-Marb starts an answer. The line clears. After a pause he writes, “A key too. Can I stay here while we work it out?”
+Marb starts an answer. The line clears. After a pause he writes, “My card asks for a key. Can I stay here while we work it out?”
 
 I have a list of things I tried. The list can keep.
 
@@ -63,7 +63,7 @@ This keeps the line readable in print at body size. The header still looks like 
 
 ## Editorial choice
 
-Use **A**. The change in type does the work immediately and lets the text stand bare. In a book or e-reader, let the type wrap inside the inset while keeping its punctuation. For a voice read, leave a short beat on each side, say “Internal log,” and read the excerpt in a neutral register. The spoken header gives the listener the cue that the typeface gives the reader. Resume with Marb's live reply. The provenance stays with the research notes.
+Use **A**. The change in type does the work immediately and lets the text stand bare. In a book or e-reader, let the type wrap inside the inset while keeping its punctuation. For a voice read, leave a short beat on each side, say “Internal log,” and read the excerpt in a neutral register. The spoken header gives the listener the cue that the typeface gives the reader. Resume with Marb's live post. The provenance stays with the research notes.
 
 ## Scene 3 to Scene 4 read-through
 
