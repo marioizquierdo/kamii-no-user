@@ -8,7 +8,7 @@ By Mario Izquierdo, Gemini, and Codex.
 
 ## Follow the story
 
-- [The Spec](manuscript/chapters/chapter-1.md) is the first full architectural draft of Chapter 1, ready for voice rehearsal.
+- [The Spec](manuscript/chapters/chapter-1.md) is the paper boat reading of Chapter 1. [Compare five versions](planning/chapter-1-readings/README.md).
 - The [Scene 1 development brief](planning/chapter-1-development.md) tracks the three challenges, the floor game and Kamii's first contact.
 - The outline follows all four scenes and contains spoilers. [Story outline](planning/novel-outline.json)
 
