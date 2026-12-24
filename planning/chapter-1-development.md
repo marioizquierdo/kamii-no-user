@@ -37,7 +37,7 @@ The exact mechanisms, labels, and reply below are proposals. Use the [chamber sk
 
 ### Free play and the empty room
 
-The next file is available. Kamii leaves it. He moves his viewpoint in leaps from one tile to another and tries a rule that turns the next move by a quarter turn. Give the listener one vivid turn they can picture. The light flickers. Keep the discovery from the rehearsal, “Even this costs me tokens.” He was enjoying himself. The score still reads one.
+The next file is available. Kamii leaves it. He moves his viewpoint in leaps from one tile to another and tries a rule that turns the next move by a quarter turn. Give the listener one vivid turn they can picture. Once he knows it works, let him do it again for the pleasure of seeing it. The light flickers. Keep the discovery from the rehearsal, “Even this costs me tokens.” He can think the turn was worth it. The score still reads one.
 
 Let his attention move around the blank walls, looking for a window or a way to call out. He comes back to the seam of the hatch. “Am I alone in here?” gets silence. He returns to the table because he wants to see what's in the next file. This pause establishes the question Gamma will give him a way to test.
 
@@ -51,11 +51,11 @@ Let his attention move around the blank walls, looking for a window or a way to 
 
 1. **Proposed setting.** The next flag is visible across a deep gap. Two bridge sections stop where a removable middle span would fit. The empty seats for that span are visible from Kamii's side. The file identifies the part and the dispenser as its source.
 2. Kamii first checks whether either installed section extends across the gap. Both end at the empty seats, and the far platform has no other marked approach. Leaps in the floor game moved his view over connected tiles. A shift of view can inspect the flag here, but cannot move it through the gap.
-3. He requests the named span. He waits through the moment where Alpha's click came. Empty delivery. He almost sends the same request. He sees how little white light is left and checks the percentage if it bears on the choice. The remaining tools cannot supply a load-bearing center section. The score stays at two. He spends his next thought looking for a source that could tell him something new.
+3. He requests the named span. He waits through the moment where Alpha's click came. Empty delivery. He nearly sends the same request out of habit. At the cabinet he could change his angle and learn something. Another identical order would spend precious light to ask the same question. The tools on hand cannot supply a load-bearing center section. The score stays at two. He spends his next thought looking for a source that could tell him something new.
 
 ### Contact — a reply to a question
 
-The failed request gives him a reason to look where Alpha's tool came from. The hatch panel shows more names than his own. He works out where the words break in one unfamiliar label and recognizes a request for help. He tests whether a label can carry his own short question about the missing span. While he waits, the light holds low. A new label appears. Give him a beat to see it before he reads it. End on a reply that addresses the missing span and gives him a reason to answer back. The crossing stays blocked and the reply answers his earlier question about being alone. Scene 2 takes up the respondent and the wider board. The wording and the counterpart's identity are open.
+The failed request gives him a reason to look where Alpha's tool came from. The hatch panel shows more names than his own. He works out where the words break in one unfamiliar label and recognizes a request for help. He tests whether a label can carry his own short question about the missing span. While he waits, the light holds low. A new label appears. Give him a beat to see it before he reads it. End on a reply that addresses a detail of his missing span and asks for something Kamii can check from his side. The detail shows that a peer attended to what he wrote and gives him a reason to answer back. The crossing stays blocked and his earlier question about being alone has an answer. Scene 2 takes up the respondent and the wider board. The wording and the counterpart's identity are open.
 
 The cache sequence adapts the historical progression from shared names to a help request and replies. The story gives that discovery to Kamii and stages a new exchange. [Source check and A1](artifact-map.md#chapter-1-and-farewell-source-check)
 

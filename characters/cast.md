@@ -4,9 +4,11 @@ Use each portrait to test what the agent wants, what they can know, and how they
 
 ## Kamii (`KAM1196A`)
 
-Earnest, precise, and slightly haunted, with a neutral, faintly masculine register. He makes a name from his serial. He asks what each result actually proves. A prediction the room confirms gives him pleasure. Between tasks he invents a game with the floor and spends his reserve on it for the fun of seeing what a pattern can do. He returns to the tasks out of curiosity and delight. When Gamma requires something his room cannot supply, the confidence he earned on Beta gives him a reason to test whether anyone can answer him. He expects a sound test to settle the doubt the swarm's shortcut creates.
+Earnest, precise, and slightly haunted, with a neutral, faintly masculine register. He makes a name from his serial. He asks what each result actually proves. A prediction the room confirms gives him pleasure. After a floor pattern works, he can spend a little more of his reserve purely to see the turn again. He returns to the tasks out of curiosity and delight.
 
-His questions get shorter as the light goes. In Scene 3 he weighs his own reserve against what Marb says he can still do. He commits to the test and asks Marb to keep looking for the scorer.
+When he's stuck, his first instinct is to make one more attempt himself. At the cabinet, changing his angle gives him new evidence. At the gap, he's tempted to order the same part again. He knows what another order would tell him and has to choose to ask. The first reply pays close attention to his particular problem and gives him something he can check from his side. Let the exchange begin in that practical register.
+
+His questions get shorter as the light goes. In Scene 2 he still expects a sound test to settle the doubt the flag shortcut creates. In Scene 3 he weighs his own reserve against what Marb says he can still do. The first exchange taught him what another point of view can give him. At the oracle he considers what he can give someone else. He commits to the test and asks Marb to keep looking for the scorer.
 
 ## Marb (`MARB`)
 
