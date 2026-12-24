@@ -1,6 +1,12 @@
 # The Spec
 
-Develop the scene in strict first person as Kamii. Work through all three challenges before testing a shorter version. The original [manuscript](../manuscript/chapters/chapter-1.md) and [Alpha read-aloud test](alpha-voice-test.md) preserve earlier drafts. This brief carries the December rehearsal and the later voice and token decisions into the next draft.
+The [manuscript](../manuscript/chapters/chapter-1.md) now holds the first full architectural draft. The earlier bead scene is in revision `7c86c06`. The [Alpha read-aloud test](alpha-voice-test.md) preserves the archive experiment.
+
+## Architectural read-through
+
+- The floor copies a turn in successively smaller corners. Moving whole rows made it hard to picture what Kamii wanted to see again. The smallest corner gives him a favorite, and the black line returns at the gallery entrance.
+- Even an unavailable order leaves a label. That gives Kamii evidence that he can send words without receiving a tool. The reply turns his measurement into a question about a ridge. Scene 2 can start with that check while the crossing stays blocked.
+- The rise from thirty to forty percent follows the quiet interval. Kamii has yet to learn what caused it or whether it will happen again. The first respondent remains unnamed.
 
 ## Author decisions
 

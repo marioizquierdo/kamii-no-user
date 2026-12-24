@@ -8,7 +8,7 @@ A four-scene literary sci-fi story of roughly 4,200 words by Mario Izquierdo, Ge
 - **Character.** Start with the relevant entry in the [cast notes](characters/cast.md) and the choice that character faces.
 - **Structure or history.** Use the [Story Bible](planning/novel-outline.json) for the four-scene arc and the [research kit](planning/artifact-map.md) for evidence, vocabulary, and artifact choices.
 
-Scene 1 is in design. Use the Scene 1 brief for the architectural flag challenges, the rehearsal decisions, and the proposed mechanisms. Develop all three challenges through the first live reply before assessing compression. The [first draft](manuscript/chapters/chapter-1.md) records the earlier attempt. Follow the authors' current direction and work at the stage they ask for. Treat sketches, spec wording, and beats as working ideas. If a rehearsal reveals a better choice, revise the relevant note and record what it solves or changes downstream.
+Scene 1 is in rehearsal. Use the Scene 1 brief for the architectural flag challenges, the rehearsal decisions, and the proposed mechanisms. Develop all three challenges through the first live reply before assessing compression. The [architectural draft](manuscript/chapters/chapter-1.md) is ready for Mario’s voice rehearsal. Follow the authors' current direction and work at the stage they ask for. Treat sketches, spec wording, and beats as working ideas. If a rehearsal reveals a better choice, revise the relevant note and record what it solves or changes downstream.
 
 ## Let the reader discover it
 

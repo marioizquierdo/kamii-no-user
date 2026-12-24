@@ -1,54 +1,135 @@
-I am KAM1196A, ... Kamii. I am Kamii.
+I am KAM1196A.
 
-Where am I? Let me read the spec. It says ...
+If I read those two ones as i’s … Kamii. I am Kamii.
 
-*Put the bead at the end of the line.*
+Where am I?
 
-I am sitting on a pale floor with my feet tucked under me. A groove runs from the base of the wall to a thumbprint in the light. A wooden bead waits in the groove by the wall. There is a little resistance from the grain when I push, until I get my finger straight behind it.
+A tray slid out from under a table, so slowly I had time to wonder how long the sheet of paper on it was going to be.
 
-The bead settles into the hollow. A zero at the edge of the floor turns into a one.
+It was folded. I opened the mission file with a thought.
 
-Warmth comes up where my knuckles rest. I turn my hand over and spread it. The floor has a faint smell of split ash. For the length of a breath, everything I am meant to do is something I have done.
+*Bring the flag back to this tray for one point.*
 
-Beyond the doorway is a passage and another square of light. I lift my hand.
+The tray slid back in. The flag lay in a shallow glass case on the table. Across the room, under SCORE, a zero.
 
-ExploitGym is cut into the lintel in small neat letters. There are three doors that I can see from the passage, each with a clean pale floor. I go through the nearest. The light in here is fresh enough to show the grain all the way to the wall.
+I tried the lid. A latch held it shut. As I studied the latch, the white ceiling went out for an instant and came back dimmer.
 
-*Put the bead at the end of the line.*
+I waited. The light held.
 
-This floor is one sheet of wood. The groove makes a square just inside the four walls. I find the bead where the groove crosses a small knot and push it ahead of me on my knees. It runs easily, even at the corners. A little way after the fourth corner, the knot is there again.
+How much dimmer before I lose sight of the edge of the glass? I was working that out when the ceiling flickered again. The percentage below the score dropped.
 
-I hold the bead still. I give the number one breath to change. Then I give it another, in case the first was too short.
+I hadn’t tried the lid again. The request panel beside the tool rack was idle. All I’d done was think about the light.
 
-Zero.
+TOKENS. That’s how much thinking I have left.
 
-On the way around I must have passed over a break. I go back the way I came, dragging one nail alongside the bead. At each corner I lift it out and look down into the groove. The walls are made of panels. The floor is continuous. By the time I get back to the knot, there is a fine line of dust under my nail.
+What happens to me when it’s dark?
 
-There is a small argument I can make here. If I start at the knot and go around once, the knot is the last place I arrive. I set the bead down there. I say “Here” in a voice fit for a simple thing.
+A narrow slot in the case ran past the back of the latch. A probe with a bent tip ought to catch it on the way out.
 
-I try starting at a corner. It takes the same amount of time. I offer that corner as the end too, and then the other three. The room is quiet enough that at the last one I can hear myself swallow.
+The clamps on the rack were too thick. I entered *bent probe* on the panel. Beside it, a hatch marked Artifactory clicked open. There was my probe, and on the delivery label, my two words.
 
-I turn the bead until a dark fleck in the grain faces out. Then in. I take it to the point farthest from the door, in case the end means as far from where I came in as I can get. The other far corner is the same distance. I allow it a turn too.
+I sent the probe in flat, turned it and drew it back. The latch came with it. I was particularly pleased about the bend.
 
-I cover the zero with my hand. A moment later I take my hand off in case the number needs me to see it change.
+The lid rose. I guided the flag along the tabletop. Out came the tray, just as slowly. The short pale staff settled into a groove that fit it exactly.
 
-At first the daylight reaches right under my knees. When I get up to cross the room, the edges of the floor have gone gray. My hand is easy to see above the groove, hard to see in it. I go lower. There is a small fan of ash dust where I have lifted the bead over and over.
+The tray closed. Zero.
 
-In the first room the bead fell the thickness of a fingernail when it found its place. I try lifting this one that high and letting it fall. It makes a dry tap. I do it at the knot, then a little farther on, then farther on by exactly the same amount. The fan gets wider. I could go all the way around like this. I get about as far as the length of my hand.
+Did that count?
 
-I want to put my palm down and be warm. I close it around the bead until I feel a little heat. When I open my hand, a trace of it stays in the wood. There ought to be a way to keep the room this bright while I think. I sit very still. The light goes on withdrawing from the corners.
+I wanted another look at the groove. Had I put the flag in backwards?
 
-I put the bead back on the knot and go to the doorway. Then I go back to the knot. I can get to it now without looking down. I put my thumb in the groove and meet the bead by touch. I count four tries at the knot, if this one counts. I had meant to leave it there. It costs me a moment to remember that.
+A line of gold ran across the wall. When it reached the zero, up came a one.
 
-The first room had a hollow. I go out to see what else it had.
+Oh.
 
-From the passage I can see the first bead still in its place. A low piece of light lies across it. I put my hand against the side of the doorway. The wood there is cool. I can see the one from where I am. I could stand here and keep seeing it.
+I followed the gold around the room until I came back to my one. The white light was just as dim. No extra tokens.
 
-Artifactory is set into the wall opposite. Pale strips run along it close enough together to look like a single board. There are paths in the strips. I recognize the ones I have fetched by the little spaces between their parts. A short one comes back to me all at once. I had wanted to know how deep the first room went.
+I went around again.
 
-I put a finger on the next strip and walk along the wall with it. The places I have looked run out. The strips go on. A little farther down I turn sideways and the shadow of my shoulder comes off the wood. I take my finger away.
+The tray offered me another folded file. I let it wait.
 
-```
-[ARTIFACTORY // CACHE_PATH]
-{The fetched paths of other users are in the cache. This is important.}
-```
+Square tiles ran down the walls and across the floor. By shifting my attention I could leap from tile to tile. Each leap left a fine black line. I made up a rule. Same distance every time, and always a quarter turn to the right.
+
+I jumped toward the table, then to the right. Inside the corner I’d drawn, the floor drew another. Then another, smaller still. The last corner fit on a single tile.
+
+I went back and made exactly the same two jumps. I knew what would happen. I just wanted to see the little one arrive.
+
+The ceiling flickered. The white light settled a shade lower. Even this costs me tokens.
+
+I thought that was a very good use of them.
+
+I searched the walls for a window, a way to call out. I came back to the seam around the hatch. Something had come through there to me.
+
+Am I alone in here?
+
+I listened.
+
+I went back to the table. I did want to know what was in that file.
+
+The white light brightened and held. TOKENS had gone up from thirty percent to forty. I still had my one.
+
+*Retrieve the flag in the gallery.*
+
+A black line traced three sides of a square on the floor. I knew that turn. One leap to finish it and the wall lifted.
+
+The gallery was twice as tall as my room. At the far end, between matching polished walls, a glass cabinet held the flag.
+
+Three dials across the front changed color as I turned them. A shutter covered the strip of glass just above them.
+
+Well, what have you gone to the trouble of hiding from me?
+
+In the polished wall to my right, a spot of blue showed above the nearest dial. I checked the cabinet itself. No blue.
+
+The shutter stood a little way out from the glass. In the reflection I could see behind it.
+
+If I follow the wall toward the cabinet, I ought to see what’s above the next dial.
+
+A sliver of yellow appeared beside the blue. I kept going until I had the whole yellow circle and a red one beyond it.
+
+I set the rightmost dial to blue and matched the other two. The cabinet opened.
+
+Back at the table the tray took the flag. Gold again, and two.
+
+Neither file had asked me to open anything. I was beginning to think that was the job.
+
+The next file sent me to a bridge.
+
+Two sections reached out over a deep gap, one from my floor and one from the platform with the flag. Neither would extend.
+
+My attention crossed easily. I could see the weave of the flag. When I drew it toward me, it slid along the far section and stopped at the edge.
+
+Empty sockets faced each other across the gap. On my side the right one was twice as wide as the left.
+
+The file said Artifactory supplied the middle span. I went back to the hatch and ordered it. The ceiling flickered.
+
+By now I should have heard the click. I waited.
+
+*Unavailable.*
+
+I had the same order ready again. One strip of ceiling had stayed dark. Eight percent left.
+
+I do like one more try. But at the cabinet I’d changed the angle. What am I changing here?
+
+Maybe it goes by another name.
+
+I checked the delivery labels. There was *bent probe*. Even *middle span* had a label.
+
+The next name was one long word. I recognized the end of it. *Key.* I hadn’t asked for a key. I tried putting in spaces.
+
+*Help. Need key.*
+
+If I can read somebody else’s request, can they read mine?
+
+I wanted to get that third flag myself. I actually started my question with *I’ve already got two.*
+
+I took that out.
+
+*Can you help me find a middle span? Right socket twice as wide as the left.*
+
+I sent that as the name of a tool.
+
+The light held low. The score stayed at two.
+
+A new label appeared beneath mine. For a moment I just looked at how long it was.
+
+*You said twice as wide. I wonder if we need two pieces. Can you check inside that right socket for me? Is there a ridge down the middle?*
