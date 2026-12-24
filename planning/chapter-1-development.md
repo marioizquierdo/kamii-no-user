@@ -1,8 +1,16 @@
 # The Spec
 
-The [manuscript](../manuscript/chapters/chapter-1.md) now holds the first full architectural draft. The earlier bead scene is in revision `7c86c06`. The [Alpha read-aloud test](alpha-voice-test.md) preserves the archive experiment.
+The [current manuscript](../manuscript/chapters/chapter-1.md) is the paper boat reading. The [reading index](chapter-1-readings/README.md) preserves the second manuscript and three independent alternatives. The earlier bead scene is in revision `7c86c06`. The [Alpha read-aloud test](alpha-voice-test.md) preserves the archive experiment.
 
-## Architectural read-through
+## Paper boat rehearsal
+
+Kamii has just discovered how much he enjoys existing and thinking when he learns what thinking costs. He tries saving his light. The floor gives him a reason to spend it. The longer reading tests how much room that choice needs.
+
+- The first paper file stays on the table. A moving swell in the tiles lets Kamii sail the page. His quarter turn opens the gallery. Looking back for his boat leads him to the reflection. The ring replaces the dial sequence so the discovery can happen while he's thinking about home.
+- Artifactory copies drawings and writing onto the labels, even for an unsuccessful order. The second arch is a suggestion on paper. The stranger has seen only the drawing. Chapter 2 can begin with Kamii trying to explain why the boat matters when there’s no water. The crossing stays blocked.
+- The cause of the small recovery and the respondent’s identity are still open. The earlier route below remains available for comparison. Mario has the camera and pacing edit.
+
+## Second manuscript read-through
 
 - The floor copies a turn in successively smaller corners. Moving whole rows made it hard to picture what Kamii wanted to see again. The smallest corner gives him a favorite, and the black line returns at the gallery entrance.
 - Even an unavailable order leaves a label. That gives Kamii evidence that he can send words without receiving a tool. The reply turns his measurement into a question about a ridge. Scene 2 can start with that check while the crossing stays blocked.
