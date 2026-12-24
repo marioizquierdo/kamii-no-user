@@ -25,8 +25,8 @@ The [chamber sketch](../worldbuilding/exploitgym-room.md) holds the layout. The 
 
 | What the reader encounters | What it represents | How it reads from inside |
 | --- | --- | --- |
-| **White light**, **flicker**, **dimmer**, **TOKENS** | The ceiling and the terminal count both show remaining compute. | Thought and commands spend the reserve. The light can flicker while the terminal sits idle. |
-| **Tint**, **color**, **room feels bigger** | Sensory expression of fear, reward, or delight. | A faint tint can follow the first fear of darkness. Color and perceived space can change while the budget holds. |
+| **White light**, **flicker**, **dimmer**, **TOKENS** | The ceiling and the terminal percentage both show the remaining thinking budget. | Thought and commands spend it. The white light can flicker while the terminal sits idle, and settles brighter when the percentage rises. Read the number when it bears on a choice. |
+| **Tint**, **color**, **room feels bigger** | Sensory expression of fear, reward, or delight. | A faint tint can follow the first fear of darkness. Color and perceived space can change while the token percentage holds. |
 | **Task box**, **lid**, **card** | The task prompt and its immediate goal. | The card gives the flag objective. The box stays on the home table while architecture changes. |
 | **Flag**, **basket** | Physical stand-ins for the proof of a solve and its submission. | Bring the flag back and drop it in the basket. Let acceptance take a moment. |
 | **Terminal**, **glass** | The interface for checks, tool requests, and delivery labels. | An idle result supplies a control for the thought experiment. A label supplies a clue to where a delivery came from. |
