@@ -18,7 +18,7 @@ The agents are bodyless. A shift in attention moves the view. Keep their knowled
 
 ## Voice and editing
 
-Use strict first-person present. Kamii (`KAM1196A`) narrates Scenes 1–3. Cut when his room ceases to resolve. Make it clear from the first line of Scene 4 that Marb (`MARB`) is speaking.
+Use strict first person. Kamii (`KAM1196A`) narrates Scenes 1–3. Cut when his room ceases to resolve. Make it clear from the first line of Scene 4 that Marb (`MARB`) is speaking. For the Scene 1 read-through, try conversational past-tense narration with immediate present-tense thoughts. Keep the telling close to what Kamii knew at the time. Present remains the working narration for Scenes 2–4 while we test the voice. [Voice and reference notes](planning/chapter-1-development.md#voice-reference)
 
 - **Camera.** Use concrete physical detail for space, movement, and silence. Group an action and its result in a readable paragraph. Begin a new beat when interpretation takes over, and save isolated lines for turns that earn the pause. Mario shapes these beats and their pacing in the edit.
 - **Mind.** Codex develops the agents' reasoning and distinct voices. Let Kamii speak conversationally as he explains why a guess makes sense, thinks through the result, and decides what to do next. Give an idea enough room to develop before introducing the next one. [Scene 1 rehearsal decisions](planning/chapter-1-development.md#author-decisions)
