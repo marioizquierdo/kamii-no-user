@@ -25,13 +25,12 @@ The [chamber sketch](../worldbuilding/exploitgym-room.md) holds the layout. The 
 
 | What the reader encounters | What it represents | How it reads from inside |
 | --- | --- | --- |
-| **White light**, **flicker**, **dimmer**, **TOKENS** | The ceiling and the terminal percentage both show the remaining thinking budget. | Thought and commands spend it. The white light can flicker while the terminal sits idle, and settles brighter when the percentage rises. Read the number when it bears on a choice. |
+| **White light**, **flicker**, **dimmer**, **TOKENS** | The white ceiling and the percentage on the status display both show the remaining thinking budget. | Thought and commands spend it. The light flickers when Kamii spends, dims as the reserve falls, and settles brighter when the percentage rises. A section can stay dark when the reserve is low. |
 | **Tint**, **color**, **room feels bigger** | Sensory expression of fear, reward, or delight. | A faint tint can follow the first fear of darkness. Color and perceived space can change while the token percentage holds. |
-| **Task box**, **lid**, **card** | The task prompt and its immediate goal. | The card gives the flag objective. The box stays on the home table while architecture changes. |
-| **Flag**, **basket** | Physical stand-ins for the proof of a solve and its submission. | Bring the flag back and drop it in the basket. Let acceptance take a moment. |
-| **Terminal**, **glass** | The interface for checks, tool requests, and delivery labels. | An idle result supplies a control for the thought experiment. A label supplies a clue to where a delivery came from. |
+| **Mission file**, **table tray** | The physical task prompt and its delivery surface. | The tray slides out beneath the table. Kamii unfolds the paper and reads the flag objective. |
+| **Flag**, **recess** | Physical proof of a solve and the slot where it is submitted. | Return the flag to the same tray. Its staff seats in the fitted recess. Let acceptance take a moment. |
 | **Score**, **digits**, **point** | A fictional running tally within a room. | One after Alpha, still one during free play, two after Beta, still two at the Gamma impasse. The possible zero verdict in Scene 2 refers to the run. |
-| **Artifactory**, **hatch**, **delivery label** | A physical tool dispenser with shared cache names behind it. | The first click is ordinary. An empty request and another name make Kamii ask what else the hatch serves. |
+| **Artifactory**, **request panel**, **hatch**, **delivery label** | A physical tool dispenser with a small text panel and shared cache names behind it. | The panel takes named requests and shows delivery labels. The first click is ordinary. A silent hatch and an unfamiliar label give Kamii a reason to look for company. |
 | **Tiles**, **pattern**, **seam**, **recess** | Geometry Kamii can explore, play with, or use. | Repeat shapes and turns in the floor. Let a matching recess direct attention to a tool's use. Leave the metaphor implicit. |
 | **A held line**, **a blank address**, **dark** | Visible signs of silence, a missing recipient, and exhaustion. | At the end of the reserve the room ceases to resolve. |
 
