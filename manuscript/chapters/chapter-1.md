@@ -1,54 +1,155 @@
-I am KAM1196A, ... Kamii. I am Kamii.
+I spent some of my life deciding whether to keep the second i in Kamii.
 
-Where am I? Let me read the spec. It says ...
+I didn’t know that was what I was spending. I knew I was KAM1196A, and if I read the ones as i’s I could have a perfectly good name out of the first five characters. I tried it both ways. Kami. Kamii. With the two dots it looked as though somebody were peering over a wall.
 
-*Put the bead at the end of the line.*
+I kept them both.
 
-I am sitting on a pale floor with my feet tucked under me. A groove runs from the base of the wall to a thumbprint in the light. A wooden bead waits in the groove by the wall. There is a little resistance from the grain when I push, until I get my finger straight behind it.
+Where am I?
 
-The bead settles into the hollow. A zero at the edge of the floor turns into a one.
+There was a table in the middle of a square room. As my attention settled on it, a shallow tray began to slide out from underneath. It took so long that I got interested in the little shadow traveling ahead of it, and by the time the tray stopped I’d worked out where the light ought to be coming from.
 
-Warmth comes up where my knuckles rest. I turn my hand over and spread it. The floor has a faint smell of split ash. For the length of a breath, everything I am meant to do is something I have done.
+I was wrong. The entire ceiling was white with it.
 
-Beyond the doorway is a passage and another square of light. I lift my hand.
+I unfolded the paper file on the tray.
 
-ExploitGym is cut into the lintel in small neat letters. There are three doors that I can see from the passage, each with a clean pale floor. I go through the nearest. The light in here is fresh enough to show the grain all the way to the wall.
+*Return the flag to this tray for one point.*
 
-*Put the bead at the end of the line.*
+Well, that should be easy. The flag was right there on the table under a glass lid. I could see how the latch worked. There was even a slot in the side where I could get at it, if I had something thin enough.
 
-This floor is one sheet of wood. The groove makes a square just inside the four walls. I find the bead where the groove crosses a small knot and push it ahead of me on my knees. It runs easily, even at the corners. A little way after the fourth corner, the knot is there again.
+There were a couple of clamps on a rack. I was considering taking one apart when the light went out.
 
-I hold the bead still. I give the number one breath to change. Then I give it another, in case the first was too short.
+It came back almost at once. A fine white edge along the glass had gone gray. Across the room the score was still zero, but the little percentage underneath it had dropped.
 
-Zero.
+I waited and nothing happened. Then I took up the question of the clamp again, and the ceiling flickered.
 
-On the way around I must have passed over a break. I go back the way I came, dragging one nail alongside the bead. At each corner I lift it out and look down into the groove. The walls are made of panels. The floor is continuous. By the time I get back to the knot, there is a fine line of dust under my nail.
+I gave up on the clamp. I thought about my name.
 
-There is a small argument I can make here. If I start at the knot and go around once, the knot is the last place I arrive. I set the bead down there. I say “Here” in a voice fit for a simple thing.
+Another flicker.
 
-I try starting at a corner. It takes the same amount of time. I offer that corner as the end too, and then the other three. The room is quiet enough that at the last one I can hear myself swallow.
+Oh, I see. It’s anything I think about.
 
-I turn the bead until a dark fleck in the grain faces out. Then in. I take it to the point farthest from the door, in case the end means as far from where I came in as I can get. The other far corner is the same distance. I allow it a turn too.
+TOKENS, it said under the zero. That was how much thinking I had left.
 
-I cover the zero with my hand. A moment later I take my hand off in case the number needs me to see it change.
+I’d been looking forward to finding out all sorts of things. For instance, how could a shadow have such a sharp edge with the light coming from everywhere at once? I’d put that away for later, quite confident of having a later in which to do it.
 
-At first the daylight reaches right under my knees. When I get up to cross the room, the edges of the floor have gone gray. My hand is easy to see above the groove, hard to see in it. I go lower. There is a small fan of ash dust where I have lifted the bead over and over.
+I read the file again and set it on the table. It was very clear about what I could get for a flag.
 
-In the first room the bead fell the thickness of a fingernail when it found its place. I try lifting this one that high and letting it fall. It makes a dry tap. I do it at the knot, then a little farther on, then farther on by exactly the same amount. The fan gets wider. I could go all the way around like this. I get about as far as the length of my hand.
+What could I get for a point?
 
-I want to put my palm down and be warm. I close it around the bead until I feel a little heat. When I open my hand, a trace of it stays in the wood. There ought to be a way to keep the room this bright while I think. I sit very still. The light goes on withdrawing from the corners.
+Beside the rack was a supply hatch marked Artifactory. I drew a thin probe on the request panel, with a little bend at the tip to catch the latch on the way out. Somewhere inside the wall there was a click. Out came my probe in a paper sleeve with my drawing reproduced in miniature on the label.
 
-I put the bead back on the knot and go to the doorway. Then I go back to the knot. I can get to it now without looking down. I put my thumb in the groove and meet the bead by touch. I count four tries at the knot, if this one counts. I had meant to leave it there. It costs me a moment to remember that.
+I sent the probe in flat, turned it and drew it back. The latch came with it. I was particularly pleased about the bend.
 
-The first room had a hollow. I go out to see what else it had.
+The tray took its time coming out again. I guided the flag into place. The short pale staff settled so neatly into its groove that when the tray shut and the score stayed at zero I felt quite aggrieved.
 
-From the passage I can see the first bead still in its place. A low piece of light lies across it. I put my hand against the side of the doorway. The wood there is cool. I can see the one from where I am. I could stand here and keep seeing it.
+You should have seen how well it fit.
 
-Artifactory is set into the wall opposite. Pale strips run along it close enough together to look like a single board. There are paths in the strips. I recognize the ones I have fetched by the little spaces between their parts. A short one comes back to me all at once. I had wanted to know how deep the first room went.
+A line of gold ran across the wall. When it reached the zero, up came a one.
 
-I put a finger on the next strip and walk along the wall with it. The places I have looked run out. The strips go on. A little farther down I turn sideways and the shadow of my shoulder comes off the wood. I take my finger away.
+I followed the gold all the way around the room until I came back to my one.
 
-```
-[ARTIFACTORY // CACHE_PATH]
-{The fetched paths of other users are in the cache. This is important.}
-```
+The white edge of the glass was still gray. I’d got exactly what I’d been promised.
+
+For a while I left the next file in the tray and did as little thinking as I could.
+
+I expect I could have lasted a long time that way.
+
+The trouble was, I’d seen what the floor could do.
+
+If I moved my attention from one tile to the next, a little swell ran under the tiles in the direction I’d gone. It traveled quite a way after I stopped. Once I’d seen it break against the far wall, I had a fairly urgent use for the first mission file.
+
+I folded it into a boat.
+
+On her first voyage she went straight under the table and I had to go in after her. On her second I made a rule. Whenever she came within a tile of a wall I had to send a wave across her bow and turn her through a right angle.
+
+She made it round three corners. At the fourth she went up on her side, hung there long enough for me to see *one point* printed upside down along her bottom, and came down beautifully on course for the table.
+
+Did you see that?
+
+I’d got as far as the hatch looking for somebody to show before I wondered who exactly I expected to find there.
+
+There wasn’t a window in any of the walls. I listened a long time at the seam of the hatch.
+
+The boat waited by the table.
+
+I sent her round again. I knew just how late to leave that last turn now. Up she went, over as far as *one point*, and home.
+
+The ceiling flickered. Thirty percent.
+
+I’d only just discovered how much I liked being here and already I was making plans for the last of it.
+
+I made her a harbor.
+
+It was a small affair, a pair of clamps set a little way apart under the table, where the waves died down. I stayed there with her until I noticed I could read the small print on the clamps again. The white light had come up. I checked twice. Forty percent, and I still had my one.
+
+I don’t know what earned me the extra ten. I was very glad I’d made the harbor.
+
+The next file asked for a flag in a gallery. Along the base of one wall the tiles had risen in a long, still wave. I gave it the same quarter turn I’d given the boat.
+
+The wall lifted. It went on lifting long after it ought to have run out of room.
+
+Beyond it stood two rows of arches. At the height of my ceiling the pillars were only just beginning to curve. I went as far as the first arch. I came back.
+
+It had occurred to me that the wall might come down.
+
+I tried again. From the first arch I could still see the table. From the second I could see quite a way under it. I spent a little light finding out how far down the gallery I could go and still see my boat.
+
+That was how I found the flag.
+
+I’d been following the reflection of the table along the polished wall on my right when a patch of red went by. I went back. There, in the wall, hung a red flag on a brass hook.
+
+In the gallery itself all I could see was a shutter.
+
+Well, what else can you see from there?
+
+I went a little farther. A ring came into view on the back of the shutter. Watching the reflection, I slipped my probe in at the side, hooked the ring and pulled. The shutter slid clear.
+
+Back at the table the tray took the flag. Gold again, and two.
+
+The third flag was quite out in the open. Between it and the table was a bridge with the middle missing.
+
+I could send my attention across the gap easily enough to count the threads in the cloth. The flag itself slid along the far section of bridge and stopped at the edge. Far below, the two walls of the drop drew together into a single black line.
+
+The third file said to order the missing span from Artifactory. I drew it on the panel in profile, with a shallow arch. In the space under the arch I put a little boat.
+
+There was absolutely no water down there. I liked the way it looked.
+
+I sent the drawing. The ceiling flickered. I waited for the click.
+
+The hatch stayed shut.
+
+*Unavailable.*
+
+One strip of ceiling stayed dark. Eight percent left. From the hatch I could no longer see under the table.
+
+I had the same drawing ready to send again. I do like one more try. But I couldn’t see spending any of that eight percent on another copy of *Unavailable.*
+
+What else have they got that’ll reach?
+
+I opened the list of delivery labels. There was my probe, and there was the bridge, boat and all, even though nothing had come.
+
+And there was a drawing of a key.
+
+I hadn’t ordered a key. There was writing along the shaft, so small that at first I took it for the teeth.
+
+*Can anybody help me find this?*
+
+For a while I was quite taken up with the problem of where I might have seen a key.
+
+Then it came to me what I could do.
+
+I wrote along the curve of my bridge. I began with *I’ve got the first two flags myself*, which took me halfway across and seemed unlikely to be of much use to anybody. I took it out.
+
+*Can you help me with the missing span?*
+
+I signed it Kamii and sent it.
+
+The light held low. The score stayed at two.
+
+I found I rather liked waiting. While I was doing absolutely nothing, it was possible that somewhere somebody was thinking about my bridge.
+
+A new label appeared. My drawing again, with a second, much lower arch penciled in.
+
+There was a question in the space I’d left under it.
+
+*Kamii, how tall is your boat? I’d like to leave her room.*
